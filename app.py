@@ -29,127 +29,206 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# ── Custom CSS ──────────────────────────────────────────────────────
+# ── Custom CSS - Green Terminal Theme ──────────────────────────────
 st.markdown("""
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Share+Tech+Mono&display=swap');
 
     .stApp {
-        font-family: 'Inter', sans-serif;
+        background-color: #000000 !important;
+        font-family: 'Courier Prime', 'Courier New', monospace;
+        color: #00ff00 !important;
+    }
+
+    /* Override all text colors */
+    .stApp, .stApp * {
+        color: #00ff00 !important;
     }
 
     /* Header styling */
     .main-header {
-        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+        background: #000000;
         padding: 2rem 2.5rem;
-        border-radius: 16px;
+        border-radius: 8px;
         margin-bottom: 2rem;
-        border: 1px solid rgba(255,255,255,0.05);
-        box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        border: 2px solid #00ff00;
+        box-shadow: 0 0 20px rgba(0,255,0,0.3);
     }
 
     .main-header h1 {
-        color: #e94560;
+        color: #00ff00 !important;
         font-size: 2.2rem;
         font-weight: 700;
-        margin-bottom: 0.3rem;
-        letter-spacing: -0.5px;
+        margin-bottom: 0.5rem;
+        letter-spacing: 2px;
+        text-shadow: 0 0 10px rgba(0,255,0,0.8);
+        font-family: 'Share Tech Mono', monospace;
     }
 
     .main-header p {
-        color: #a0aec0;
+        color: #00ff00 !important;
         font-size: 1rem;
         margin: 0;
+        opacity: 0.8;
     }
 
     /* Status cards */
     .metric-card {
-        background: linear-gradient(135deg, #1a1a2e, #16213e);
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 12px;
+        background: #000000;
+        border: 2px solid #00ff00;
+        border-radius: 8px;
         padding: 1.5rem;
         text-align: center;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 0 15px rgba(0,255,0,0.3);
+        transition: all 0.3s ease;
     }
 
     .metric-card:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        box-shadow: 0 0 25px rgba(0,255,0,0.6);
+        border-color: #00ff00;
     }
 
     .metric-value {
         font-size: 2.5rem;
         font-weight: 700;
-        background: linear-gradient(135deg, #e94560, #f39c12);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
+        color: #00ff00 !important;
         line-height: 1.2;
+        text-shadow: 0 0 10px rgba(0,255,0,0.8);
     }
 
     .metric-label {
-        color: #a0aec0;
-        font-size: 0.85rem;
-        margin-top: 0.3rem;
+        color: #00ff00 !important;
+        font-size: 0.95rem;
+        margin-top: 0.5rem;
         text-transform: uppercase;
-        letter-spacing: 1px;
+        letter-spacing: 2px;
+        font-weight: 600;
+        opacity: 0.8;
     }
 
     /* Alert cards */
     .alert-critical {
-        background: linear-gradient(135deg, rgba(233,69,96,0.15), rgba(233,69,96,0.05));
-        border-left: 4px solid #e94560;
+        background: #000000;
+        border-left: 5px solid #00ff00;
+        border: 2px solid #00ff00;
         border-radius: 8px;
-        padding: 1rem 1.2rem;
-        margin-bottom: 0.8rem;
-        color: #e8e8e8;
+        padding: 1.2rem 1.5rem;
+        margin-bottom: 1rem;
+        color: #00ff00 !important;
+        font-weight: 600;
+        font-size: 1rem;
+        box-shadow: 0 0 15px rgba(0,255,0,0.3);
     }
 
     .alert-warning {
-        background: linear-gradient(135deg, rgba(243,156,18,0.15), rgba(243,156,18,0.05));
-        border-left: 4px solid #f39c12;
+        background: #000000;
+        border-left: 5px solid #00ff00;
+        border: 2px solid #00ff00;
         border-radius: 8px;
-        padding: 1rem 1.2rem;
-        margin-bottom: 0.8rem;
-        color: #e8e8e8;
+        padding: 1.2rem 1.5rem;
+        margin-bottom: 1rem;
+        color: #00ff00 !important;
+        font-weight: 600;
+        font-size: 1rem;
+        box-shadow: 0 0 15px rgba(0,255,0,0.3);
     }
 
     .alert-normal {
-        background: linear-gradient(135deg, rgba(39,174,96,0.15), rgba(39,174,96,0.05));
-        border-left: 4px solid #27ae60;
+        background: #000000;
+        border-left: 5px solid #00ff00;
+        border: 2px solid #00ff00;
         border-radius: 8px;
-        padding: 1rem 1.2rem;
-        margin-bottom: 0.8rem;
-        color: #e8e8e8;
+        padding: 1.2rem 1.5rem;
+        margin-bottom: 1rem;
+        color: #00ff00 !important;
+        font-weight: 600;
+        font-size: 1rem;
+        box-shadow: 0 0 15px rgba(0,255,0,0.3);
     }
 
     /* Sidebar */
     section[data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+        background: #000000 !important;
+        border-right: 2px solid #00ff00;
+    }
+
+    section[data-testid="stSidebar"] * {
+        color: #00ff00 !important;
     }
 
     /* Divider */
     .custom-divider {
         height: 2px;
-        background: linear-gradient(90deg, transparent, #e94560, transparent);
+        background: #00ff00;
         margin: 2rem 0;
         border: none;
+        box-shadow: 0 0 10px rgba(0,255,0,0.5);
     }
 
-    /* Parameter category badge */
-    .category-badge {
-        display: inline-block;
-        padding: 0.25rem 0.75rem;
-        border-radius: 20px;
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.5px;
-        text-transform: uppercase;
+    /* Buttons */
+    .stButton button {
+        background-color: #000000 !important;
+        color: #00ff00 !important;
+        border: 2px solid #00ff00 !important;
+        font-family: 'Courier Prime', monospace !important;
+        font-weight: 700 !important;
+        box-shadow: 0 0 10px rgba(0,255,0,0.3) !important;
     }
 
+    .stButton button:hover {
+        box-shadow: 0 0 20px rgba(0,255,0,0.6) !important;
+    }
+
+    /* Input fields */
+    .stTextInput input, .stSelectbox select {
+        background-color: #000000 !important;
+        color: #00ff00 !important;
+        border: 2px solid #00ff00 !important;
+    }
+
+    /* Checkboxes and radio buttons */
+    .stCheckbox, .stRadio {
+        color: #00ff00 !important;
+    }
+
+    /* DataFrames */
     .stDataFrame {
-        border-radius: 12px;
+        border: 2px solid #00ff00;
+        border-radius: 8px;
         overflow: hidden;
+    }
+
+    /* File uploader */
+    .stFileUploader {
+        background-color: #000000 !important;
+        border: 2px solid #00ff00 !important;
+        border-radius: 8px;
+    }
+
+    /* Progress bar */
+    .stProgress > div > div {
+        background-color: #00ff00 !important;
+    }
+
+    /* Expander */
+    .streamlit-expanderHeader {
+        background-color: #000000 !important;
+        color: #00ff00 !important;
+        border: 1px solid #00ff00 !important;
+    }
+
+    /* Markdown text */
+    .stMarkdown {
+        color: #00ff00 !important;
+    }
+
+    /* Metrics */
+    [data-testid="stMetricValue"] {
+        color: #00ff00 !important;
+    }
+
+    [data-testid="stMetricLabel"] {
+        color: #00ff00 !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -217,16 +296,27 @@ def process_reports(uploaded_files=None, synthetic_dir=None):
     if uploaded_files:
         with st.spinner("🔬 Extracting data from PDFs..."):
             progress = st.progress(0)
+            status_text = st.empty()
+            
             for i, uploaded_file in enumerate(uploaded_files):
                 temp_path = Path(f"temp_{uploaded_file.name}")
                 temp_path.write_bytes(uploaded_file.read())
 
+                status_text.text(f"📄 Processing: {uploaded_file.name}")
                 report = extractor.extract_from_pdf(str(temp_path))
+                
+                # Show extraction details
+                date_str = report['date'].strftime('%d %b %Y') if report['date'] else '❌ NO DATE FOUND'
+                param_count = len(report['parameters'])
+                st.info(f"✓ {uploaded_file.name}: Date={date_str}, Parameters={param_count}")
+                
                 report['parameters'] = normalizer.normalize(report['parameters'])
                 reports.append(report)
 
                 temp_path.unlink()
                 progress.progress((i + 1) / len(uploaded_files))
+            
+            status_text.empty()
             progress.empty()
 
     elif synthetic_dir:
@@ -325,19 +415,25 @@ def create_trend_chart(param, param_df, show_ref=True, show_trend=True, height=4
     display_name = ref.get('description', param.replace('_', ' ').title())
     unit = param_df.iloc[0]['unit'] if len(param_df) > 0 else ''
 
+    # Ensure dates are properly sorted and formatted
+    param_df = param_df.copy()
+    param_df['date'] = pd.to_datetime(param_df['date'])
+    param_df = param_df.sort_values('date')
+
     fig = go.Figure()
 
-    # Reference range band
+    # Reference range band - Green theme
     if show_ref and 'normal' in ref:
         low, high = ref['normal']
         fig.add_hrect(
             y0=low, y1=high,
-            fillcolor="rgba(39,174,96,0.12)",
-            line=dict(width=1, color="rgba(39,174,96,0.3)", dash="dot"),
-            annotation_text="Normal Range",
+            fillcolor="rgba(0,255,0,0.15)",
+            line=dict(width=2, color="rgba(0,255,0,0.5)", dash="dot"),
+            annotation_text="NORMAL RANGE",
             annotation_position="top left",
-            annotation_font_size=10,
-            annotation_font_color="rgba(39,174,96,0.7)",
+            annotation_font_size=12,
+            annotation_font_color="#00ff00",
+            annotation_font=dict(family="Courier Prime, monospace", size=12),
         )
 
         # Warning bands
@@ -346,95 +442,117 @@ def create_trend_chart(param, param_df, show_ref=True, show_trend=True, height=4
         if warning_low is not None:
             fig.add_hrect(
                 y0=warning_low, y1=low,
-                fillcolor="rgba(243,156,18,0.06)",
+                fillcolor="rgba(0,255,0,0.08)",
                 line_width=0,
             )
         if warning_high is not None:
             fig.add_hrect(
                 y0=high, y1=warning_high,
-                fillcolor="rgba(243,156,18,0.06)",
+                fillcolor="rgba(0,255,0,0.08)",
                 line_width=0,
             )
 
-    # Data points with color coding
+    # Data points with green color coding
     point_colors = []
+    point_symbols = []
     for _, row in param_df.iterrows():
         status = row.get('status', 'unknown')
         if status == 'critical':
-            point_colors.append('#e94560')
+            point_colors.append('#00ff00')  # Bright green
+            point_symbols.append('diamond')
         elif status in ('warning', 'borderline'):
-            point_colors.append('#f39c12')
+            point_colors.append('#00cc00')  # Medium green
+            point_symbols.append('square')
         else:
-            point_colors.append('#27ae60')
+            point_colors.append('#00ff00')  # Bright green
+            point_symbols.append('circle')
 
-    # Main data line
+    # Main data line - Green
     fig.add_trace(go.Scatter(
         x=param_df['date'],
         y=param_df['value'],
         mode='lines+markers',
         name=display_name,
-        line=dict(width=2.5, color='#4ecdc4'),
+        line=dict(width=3.5, color='#00ff00'),  # Bright green line
         marker=dict(
-            size=10,
+            size=14,
             color=point_colors,
-            line=dict(width=2, color='white'),
-            symbol='circle',
+            line=dict(width=3, color='#000000'),  # Black border
+            symbol=point_symbols,
         ),
         hovertemplate=(
-            f"<b>{display_name}</b><br>"
-            "Date: %{x|%d %b %Y}<br>"
-            f"Value: %{{y:.2f}} {unit}<br>"
+            f"<b style='color:#00ff00; font-size:14px'>{display_name}</b><br>"
+            "<b style='color:#00ff00'>DATE:</b> <span style='color:#00ff00'>%{x|%d %b %Y}</span><br>"
+            f"<b style='color:#00ff00'>VALUE:</b> <span style='color:#00ff00'>%{{y:.2f}} {unit}</span><br>"
             "<extra></extra>"
         ),
     ))
 
-    # Trend line (linear regression)
+    # Trend line (linear regression) - Green
     if show_trend and len(param_df) >= 3:
         x_numeric = np.arange(len(param_df))
         y_values = param_df['value'].values
         try:
             slope, intercept = np.polyfit(x_numeric, y_values, 1)
             trend_y = slope * x_numeric + intercept
-            fig.add_trace(go.Scatter(
-                x=param_df['date'],
-                y=trend_y,
-                mode='lines',
-                name='Trend',
-                line=dict(width=1.5, dash='dash', color='rgba(255,255,255,0.3)'),
-                hoverinfo='skip',
-            ))
+            
+            # Determine trend direction
+            if abs(slope) > 0.01:  # Only show trend if significant
+                trend_color = '#00ff00'
+                trend_label = '↑ INCREASING' if slope > 0 else '↓ DECREASING'
+                
+                fig.add_trace(go.Scatter(
+                    x=param_df['date'],
+                    y=trend_y,
+                    mode='lines',
+                    name=trend_label,
+                    line=dict(width=2.5, dash='dash', color=trend_color),
+                    hovertemplate=(
+                        f"<b style='color:#00ff00'>{trend_label}</b><br>"
+                        "<b style='color:#00ff00'>PREDICTED:</b> <span style='color:#00ff00'>%{y:.2f}</span><br>"
+                        "<extra></extra>"
+                    ),
+                ))
         except Exception:
             pass
 
     fig.update_layout(
         title=dict(
-            text=f"<b>{display_name}</b>",
-            font=dict(size=16, color='white'),
+            text=f"<b style='color:#00ff00; font-size:20px'>{display_name.upper()}</b>",
+            font=dict(size=20, color='#00ff00', family="Courier Prime, monospace"),
             x=0.02,
         ),
         xaxis=dict(
-            title="Date",
-            gridcolor='rgba(255,255,255,0.05)',
+            title=dict(text="<b style='color:#00ff00'>DATE</b>", font=dict(color='#00ff00', size=15)),
+            gridcolor='rgba(0,255,0,0.2)',
             showgrid=True,
+            tickfont=dict(color='#00ff00', size=13, family="Courier Prime, monospace"),
+            tickformat='%d %b<br>%Y',
+            dtick='M1',
         ),
         yaxis=dict(
-            title=f"{display_name} ({unit})",
-            gridcolor='rgba(255,255,255,0.05)',
+            title=dict(text=f"<b style='color:#00ff00'>{display_name.upper()} ({unit})</b>", font=dict(color='#00ff00', size=15)),
+            gridcolor='rgba(0,255,0,0.2)',
             showgrid=True,
+            tickfont=dict(color='#00ff00', size=13, family="Courier Prime, monospace"),
         ),
         height=height,
         hovermode='x unified',
-        plot_bgcolor='rgba(26,26,46,0.8)',
-        paper_bgcolor='rgba(0,0,0,0)',
-        font=dict(color='#a0aec0'),
+        plot_bgcolor='#000000',
+        paper_bgcolor='#000000',
+        font=dict(color='#00ff00', family="Courier Prime, monospace"),
         legend=dict(
             orientation="h",
             yanchor="bottom",
             y=1.02,
             xanchor="right",
             x=1,
+            font=dict(color='#00ff00', size=13),
+            bgcolor='rgba(0,0,0,0.9)',
+            bordercolor='#00ff00',
+            borderwidth=2,
         ),
-        margin=dict(l=60, r=20, t=60, b=50),
+        margin=dict(l=70, r=30, t=70, b=60),
     )
 
     return fig
@@ -491,6 +609,12 @@ if analysis_mode == "📁 Upload PDFs":
 
     if uploaded_files:
         reports = process_reports(uploaded_files=uploaded_files)
+        if not reports:
+            st.error("❌ No data could be extracted from the uploaded files. Please check if the PDFs contain valid blood report data.")
+        elif not any(r.get('parameters') for r in reports):
+            st.error("❌ No parameters could be extracted from the reports. The PDFs may not be in a supported format.")
+        else:
+            st.info(f"📊 Extracted data from {len(reports)} report(s) with {sum(len(r.get('parameters', [])) for r in reports)} total parameters")
 
 elif analysis_mode == "📂 Use Synthetic Data":
     synthetic_dir = Path("synthetic_reports")
@@ -508,6 +632,13 @@ if reports:
 
     # Analyze
     df = analyzer.analyze(reports)
+    
+    if df.empty:
+        st.error("❌ No data available for analysis. The DataFrame is empty.")
+        st.stop()
+    
+    st.info(f"📊 DataFrame created with {len(df)} rows and {len(df['parameter'].unique())} unique parameters")
+    
     flags = analyzer.flag_trends(df)
     stats = analyzer.get_summary_stats(df)
 
@@ -584,16 +715,18 @@ if reports:
     st.markdown("### 📊 Complete Data Summary")
 
     display_df = df.copy()
-    display_df['date'] = display_df['date'].dt.strftime('%Y-%m-%d')
+    # Ensure date column is datetime before using .dt accessor
+    display_df['date'] = pd.to_datetime(display_df['date'])
+    display_df['date'] = display_df['date'].dt.strftime('%d %b %Y')  # Format: 09 Feb 2024
 
     # Color code status
     def style_status(val):
         colors_map = {
-            'normal': 'background-color: rgba(39,174,96,0.2); color: #27ae60',
-            'borderline': 'background-color: rgba(243,156,18,0.2); color: #f39c12',
-            'warning': 'background-color: rgba(230,126,34,0.2); color: #e67e22',
-            'critical': 'background-color: rgba(233,69,96,0.2); color: #e94560',
-            'unknown': 'background-color: rgba(128,128,128,0.1); color: #888',
+            'normal': 'background-color: rgba(46,213,115,0.3); color: #ffffff; font-weight: 600',
+            'borderline': 'background-color: rgba(255,165,2,0.3); color: #ffffff; font-weight: 600',
+            'warning': 'background-color: rgba(255,165,2,0.3); color: #ffffff; font-weight: 600',
+            'critical': 'background-color: rgba(255,75,87,0.3); color: #ffffff; font-weight: 600',
+            'unknown': 'background-color: rgba(128,128,128,0.2); color: #ffffff; font-weight: 600',
         }
         return colors_map.get(val, '')
 

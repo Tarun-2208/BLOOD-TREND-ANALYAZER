@@ -298,7 +298,7 @@ def generate_report(extraction_results, flag_results, output_file="evaluation_re
 
     report_text = "\n".join(lines)
 
-    with open(output_file, 'w') as f:
+    with open(output_file, 'w', encoding='utf-8') as f:
         f.write(report_text)
 
     print(f"\nEvaluation report saved to '{output_file}'")

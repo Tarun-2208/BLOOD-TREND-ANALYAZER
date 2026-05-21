@@ -1,0 +1,74 @@
+﻿============================================================
+Blood Report Analyzer ΓÇö Evaluation
+============================================================
+
+[1/3] Evaluating field extraction...
+Evaluating extraction on 94 files...
+
+  EXTRACTION F1: 0.7665
+  Precision: 0.6484
+  Recall: 0.9373
+  Target F1 > 0.87: Γ¥î BELOW TARGET
+
+[2/3] Evaluating clinical flags...
+
+  FLAG PRECISION: 0.9714
+  Total flags: 35
+python : Traceback 
+(most recent call 
+last):
+At line:1 char:32
++ $env:PYTHONIOENCODING
+='utf-8'; python 
+evaluate.py 2>&1 | 
+Out-File -Fi ...
++                      
+          
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File "C:\Users\sai ta
+run\Desktop\np1\evaluat
+e.py", line 331, in 
+<module>
+  Correct: 34
+  Target > 0.90: Γ£à PASSED
+
+[3/3] Generating evaluation report...
+    report = generate_r
+eport(ext_results, 
+flag_results)
+             ^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^
+  File "C:\Users\sai ta
+run\Desktop\np1\evaluat
+e.py", line 302, in 
+generate_report
+    
+f.write(report_text)
+  File "C:\Users\sai ta
+run\AppData\Local\Progr
+ams\Python\Python312\Li
+b\encodings\cp1252.py",
+ line 19, in encode
+    return codecs.charm
+ap_encode(input,self.er
+rors,encoding_table)[0]
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\U0001f4ca' in 
+position 2: character 
+maps to <undefined>

@@ -26,13 +26,18 @@ class TrendAnalyzer:
 
         for report in reports:
             report_date = report.get('date')
+            
+            # Skip reports without valid dates
+            if report_date is None:
+                print(f"⚠️ Warning: Skipping report without date: {report.get('source_file', 'unknown')}")
+                continue
+                
             if isinstance(report_date, str):
                 try:
                     report_date = datetime.strptime(report_date, '%Y-%m-%d')
                 except (ValueError, TypeError):
-                    report_date = datetime.now()
-            elif report_date is None:
-                report_date = datetime.now()
+                    print(f"⚠️ Warning: Invalid date format '{report_date}' in {report.get('source_file', 'unknown')}")
+                    continue
 
             for param in report.get('parameters', []):
                 value = param.get('value')

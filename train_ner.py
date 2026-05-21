@@ -1,7 +1,8 @@
 """
 spaCy NER Training Script
 Generates training data from synthetic clinical text patterns and trains a custom NER model
-for blood report parameter extraction.
+for blood report parameter extraction. Integrates MIMIC-III clinical lab data for richer
+training examples.
 
 Entity labels:
 - LAB_PARAM: Laboratory parameter name (e.g., "Hemoglobin", "TSH")
@@ -12,6 +13,7 @@ Entity labels:
 
 import random
 import json
+import csv
 import spacy
 from spacy.tokens import DocBin
 from spacy.training import Example
@@ -263,6 +265,168 @@ TEMPLATES = [
 ]
 
 
+def generate_mimic_training_data(max_samples=2000):
+    """Generate NER training data from MIMIC-III lab events data."""
+    mimic_dir = Path("datasets/mimic3_demo")
+    labitems_file = mimic_dir / "D_LABITEMS.csv"
+    labevents_file = mimic_dir / "LABEVENTS.csv"
+
+    if not labitems_file.exists() or not labevents_file.exists():
+        print("  MIMIC-III data not found, skipping...")
+        return []
+
+    # Map of MIMIC itemids to our param names for blood-relevant items
+    MIMIC_BLOOD_ITEMS = {}
+
+    # Load D_LABITEMS to build a mapping of itemid -> (label, fluid, category)
+    item_lookup = {}
+    with open(labitems_file, 'r', encoding='utf-8') as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            itemid = row['itemid']
+            label = row['label'].strip()
+            fluid = row.get('fluid', '').strip()
+            category = row.get('category', '').strip()
+            item_lookup[itemid] = (label, fluid, category)
+
+    # Map relevant MIMIC blood items to our parameter definitions
+    mimic_to_param = {
+        '51222': 'hemoglobin', '50811': 'hemoglobin',
+        '51279': 'rbc_count',
+        '51301': 'wbc_count', '51300': 'wbc_count',
+        '51265': 'platelet_count',
+        '51221': 'hematocrit', '50810': 'hematocrit',
+        '51250': 'mcv', '51248': 'mch', '51249': 'mchc',
+        '51277': 'rdw',
+        '51256': 'neutrophils', '51244': 'lymphocytes',
+        '51254': 'monocytes', '51200': 'eosinophils', '51146': 'basophils',
+        '50862': 'albumin', '50976': 'total_protein',
+        '50912': 'serum_creatinine', '51006': 'blood_urea',
+        '50931': 'fasting_glucose', '50809': 'fasting_glucose',
+        '50852': 'hba1c',
+        '50907': 'total_cholesterol', '50905': 'ldl_cholesterol',
+        '50904': 'hdl_cholesterol', '51000': 'triglycerides',
+        '50861': 'sgpt_alt', '50878': 'sgot_ast',
+        '50863': 'alkaline_phosphatase',
+        '50885': 'total_bilirubin', '50883': 'direct_bilirubin',
+        '50993': 'tsh', '50994': 't4', '50995': 'free_t4',
+        '51001': 't3',
+        '50924': 'ferritin', '50952': 'serum_iron',
+        '51007': 'uric_acid',
+        '50971': 'potassium', '50983': 'sodium', '50902': 'chloride',
+        '50960': 'magnesium', '50970': 'phosphate',
+        '50882': 'bicarbonate', '50893': 'calcium',
+    }
+
+    # Extra params from MIMIC not in PARAM_DEFS — add inline with safe defaults
+    extra_param_defs = {
+        'potassium': {'names': ['Potassium', 'K+', 'Serum Potassium'], 'units': ['mEq/L', 'mmol/L'], 'ref': ['3.5 - 5.0']},
+        'sodium': {'names': ['Sodium', 'Na+', 'Serum Sodium'], 'units': ['mEq/L', 'mmol/L'], 'ref': ['136 - 145']},
+        'chloride': {'names': ['Chloride', 'Cl-', 'Serum Chloride'], 'units': ['mEq/L', 'mmol/L'], 'ref': ['98 - 106']},
+        'magnesium': {'names': ['Magnesium', 'Mg', 'Serum Magnesium'], 'units': ['mg/dL', 'mEq/L'], 'ref': ['1.7 - 2.2']},
+        'phosphate': {'names': ['Phosphate', 'Phosphorus', 'Serum Phosphate'], 'units': ['mg/dL'], 'ref': ['2.5 - 4.5']},
+        'bicarbonate': {'names': ['Bicarbonate', 'HCO3', 'Serum Bicarbonate'], 'units': ['mEq/L', 'mmol/L'], 'ref': ['22 - 29']},
+        'calcium': {'names': ['Calcium', 'Ca', 'Calcium Total', 'Serum Calcium'], 'units': ['mg/dL'], 'ref': ['8.5 - 10.5']},
+    }
+
+    mimic_templates = [
+        "{name}    {value}    {unit}",
+        "{name}: {value} {unit}",
+        "{name}  {value}  {unit}  ({ref})",
+        "{name}    {value} {unit}    Ref: {ref}",
+        "{name}    Result: {value} {unit}    Normal: {ref}",
+        "{name} = {value} {unit}",
+        "{name} - {value} {unit} [{ref}]",
+        "{name}: {value} {unit} ({ref})",
+    ]
+
+    training_data = []
+    events_used = 0
+
+    with open(labevents_file, 'r', encoding='utf-8') as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            if events_used >= max_samples:
+                break
+
+            itemid = row['itemid']
+            if itemid not in mimic_to_param:
+                continue
+
+            value_str = row.get('value', '').strip()
+            valuenum = row.get('valuenum', '').strip()
+            unit = row.get('valueuom', '').strip()
+
+            # Skip non-numeric values
+            if not valuenum or not unit:
+                continue
+            try:
+                float(valuenum)
+            except ValueError:
+                continue
+
+            param_key = mimic_to_param[itemid]
+
+            # Get parameter display names and ref ranges
+            if param_key in PARAM_DEFS:
+                pdef = PARAM_DEFS[param_key]
+                name = random.choice(pdef['names'])
+                ref = random.choice(pdef['ref'])
+            elif param_key in extra_param_defs:
+                pdef = extra_param_defs[param_key]
+                name = random.choice(pdef['names'])
+                ref = random.choice(pdef['ref'])
+                # Use the actual MIMIC unit if available
+                if unit:
+                    pass  # keep original unit
+                else:
+                    unit = random.choice(pdef['units'])
+            else:
+                continue
+
+            # Sometimes use the MIMIC label directly for variety
+            if random.random() < 0.3 and itemid in item_lookup:
+                mimic_label = item_lookup[itemid][0]
+                if len(mimic_label) > 2 and mimic_label.upper() != 'H':
+                    name = mimic_label
+
+            template = random.choice(mimic_templates)
+            text = template.format(name=name, value=valuenum, unit=unit, ref=ref)
+
+            # Build entity spans
+            entities = []
+            name_start = text.find(name)
+            if name_start >= 0:
+                entities.append((name_start, name_start + len(name), "LAB_PARAM"))
+
+            val_start = text.find(valuenum, name_start + len(name) if name_start >= 0 else 0)
+            if val_start >= 0:
+                entities.append((val_start, val_start + len(valuenum), "LAB_VALUE"))
+
+            unit_start = text.find(unit, val_start + len(valuenum) if val_start >= 0 else 0)
+            if unit_start >= 0:
+                entities.append((unit_start, unit_start + len(unit), "LAB_UNIT"))
+
+            ref_start = text.find(ref, unit_start + len(unit) if unit_start >= 0 else 0)
+            if ref_start >= 0:
+                entities.append((ref_start, ref_start + len(ref), "REF_RANGE"))
+
+            # Verify no overlapping entities
+            entities.sort(key=lambda x: x[0])
+            valid = True
+            for i in range(1, len(entities)):
+                if entities[i][0] < entities[i - 1][1]:
+                    valid = False
+                    break
+
+            if valid and len(entities) >= 2:
+                training_data.append((text, {"entities": entities}))
+                events_used += 1
+
+    print(f"  Generated {len(training_data)} training examples from MIMIC-III data")
+    return training_data
+
+
 def generate_training_data(n_samples=3000):
     """Generate NER training data from parameter definitions and templates."""
     training_data = []
@@ -421,13 +585,36 @@ def test_model(model_path="models/blood_report_ner"):
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("Blood Report NER Training")
+    print("Blood Report NER Training (Synthetic + MIMIC-III + Robust)")
     print("=" * 60)
 
-    # Step 1: Generate training data
-    print("\n[1/3] Generating training data...")
-    data = generate_training_data(n_samples=3000)
-    print(f"  Generated {len(data)} training examples")
+    # Step 1: Generate synthetic training data
+    print("\n[1/5] Generating synthetic training data...")
+    synthetic_data = generate_training_data(n_samples=3000)
+    print(f"  Generated {len(synthetic_data)} synthetic training examples")
+
+    # Step 2: Generate MIMIC-III training data
+    print("\n[2/5] Generating MIMIC-III training data...")
+    mimic_data = generate_mimic_training_data(max_samples=2000)
+
+    # Step 3: Load robust real-world training data
+    print("\n[3/5] Loading robust real-world training data...")
+    robust_data = []
+    robust_file = Path("training_data/ner_training_data_robust.json")
+    if robust_file.exists():
+        with open(robust_file, 'r', encoding='utf-8') as f:
+            robust_data = json.load(f)
+        print(f"  Loaded {len(robust_data)} robust real-world examples")
+    else:
+        print("  No robust training data found, skipping...")
+
+    # Combine datasets with emphasis on robust data (duplicate it for more weight)
+    data = synthetic_data + mimic_data + (robust_data * 20)  # 20x weight for real-world patterns
+    random.shuffle(data)
+    print(f"\n  Total combined training examples: {len(data)}")
+    print(f"    • Synthetic: {len(synthetic_data)}")
+    print(f"    • MIMIC-III: {len(mimic_data)}")
+    print(f"    • Robust (weighted 20x): {len(robust_data) * 20}")
 
     # Save training data
     data_dir = Path("training_data")
@@ -438,14 +625,15 @@ if __name__ == "__main__":
         json.dump(serializable, f, indent=2)
     print(f"  Saved to {data_dir / 'ner_training_data.json'}")
 
-    # Step 2: Train model
-    print("\n[2/3] Training NER model...")
-    model = train_ner_model(data, n_iter=30)
+    # Step 4: Train model
+    print("\n[4/5] Training NER model...")
+    model = train_ner_model(data, n_iter=40)  # More iterations for better learning
 
-    # Step 3: Test
-    print("\n[3/3] Testing model...")
+    # Step 5: Test
+    print("\n[5/5] Testing model...")
     test_model()
 
     print("\n" + "=" * 60)
     print("Training complete!")
     print("=" * 60)
+

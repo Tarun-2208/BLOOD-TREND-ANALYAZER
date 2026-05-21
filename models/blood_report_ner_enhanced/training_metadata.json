@@ -1,0 +1,21 @@
+{
+  "total_examples": 5537,
+  "train_examples": 4983,
+  "val_examples": 554,
+  "iterations": 30,
+  "labels": [
+    "LAB_PARAM",
+    "LAB_VALUE",
+    "LAB_UNIT",
+    "REF_RANGE"
+  ],
+  "datasets_used": [
+    "base_training_data",
+    "mimic3_parameters",
+    "indiana_medical_terms",
+    "common_blood_patterns"
+  ],
+  "mimic3_examples": 396,
+  "indiana_examples": 6,
+  "pattern_examples": 135
+}

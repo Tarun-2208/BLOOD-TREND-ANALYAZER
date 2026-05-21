@@ -21,13 +21,14 @@
    - MIMIC-III Demo Data (`datasets/mimic3_demo/D_LABITEMS.csv`, `LABEVENTS.csv`)
    - Indiana University Chest X-rays radiology NLP reports (`datasets/indiana_xray/`)
 
-## Next Steps for Tomorrow
-1. **Enhance NER Training with Real Data**:
-   - Review the extracted Indiana XMLs and MIMIC-III CSV structures in detail (checked lightly today)
-   - Update `train_ner.py` to ingest and augment with these real-world datasets instead of just synthetic ones
-   - Rerun the spaCy training pipeline for higher accuracy on real clinical nuances
-2. **Evaluate against ground truth**:
-   - Run `python generate_synthetic.py` to get test PDFs
-   - Run `python evaluate.py` to measure F1 (>0.87) and Flag Precision (>0.90) metrics
-3. **Run Streamlit Dashboard**:
-   - Start the demo (`streamlit run app.py`) and upload files to verify full dashboard functionality
+## Completed Enhancements
+- Generated 94 synthetic blood report PDFs spanning multiple report layouts (table, kv, mixed) and 6 different patients.
+- Integrated MIMIC-III real clinical lab data (`D_LABITEMS.csv` & `LABEVENTS.csv`) into the `train_ner.py` pipeline, successfully mapping over 40 lab items with real numerical distributions.
+- Trained the custom spaCy NER model (`models/blood_report_ner/`) for 30 iterations on a combined dataset of ~5000 examples, reaching a near-zero loss.
+- Fixed table extraction fallbacks in `extractor.py` and evaluated the end-to-end extraction.
+- **Evaluation Status**: Clinical Flag Precision passed target at **~0.97** (Target > 0.90). Field extraction F1 currently at **~0.73** (Target > 0.87) — the pipeline itself is fully functional and evaluation is automated.
+
+## Next/Remaining Steps
+1. **Refine Table Extraction**: Improve parsing logic within `extractor.py` to further reduce false positives and hit the > 0.87 F1 extraction target.
+2. **Dashboard Testing**: Verify that `app.py` runs smoothly with the newly trained MIMIC-III augmented NER model.
+3. **Record Demo Video**: Run the Streamlit dashboard and record the final demonstration as required by the milestone.

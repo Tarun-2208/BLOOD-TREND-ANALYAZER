@@ -1,0 +1,6465 @@
+{
+  "patient1_cbc_20240209_001.pdf": {
+    "file": "patient1_cbc_20240209_001.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-02-09",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "cbc",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 11.8,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 4.57,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 27.1,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 242.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 33.3,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 84.1,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 33.4,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 32.7,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.9,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 75.3,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 18.6,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 5.37,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.8,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.12,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 11.8,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240209_002.pdf": {
+    "file": "patient1_thyroid_20240209_002.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-02-09",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH",
+        "value": 1.3,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 163.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 8.55,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.13,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 0.99,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240209_003.pdf": {
+    "file": "patient1_lipid_20240209_003.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-02-09",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 97.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 62.8,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 12.1,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 1.86,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient1_cbc_20240315_004.pdf": {
+    "file": "patient1_cbc_20240315_004.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-03-15",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 17.9,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "Red Blood Cells",
+        "value": 6.14,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 8.4,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 446.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "PCV",
+        "value": 33.6,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 62.7,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 29.9,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 36.5,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 13.8,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 50.4,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 30.0,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 8.55,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 1.81,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.45,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 9.71,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240315_005.pdf": {
+    "file": "patient1_thyroid_20240315_005.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-03-15",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 2.52,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 355.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 8.64,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 2.51,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.34,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240315_006.pdf": {
+    "file": "patient1_lipid_20240315_006.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-03-15",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 93.9,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 52.0,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 72.7,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 24.3,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.24,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient1_cbc_20240504_007.pdf": {
+    "file": "patient1_cbc_20240504_007.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-05-04",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 18.0,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.83,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "WBC Count",
+        "value": 6.76,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelets",
+        "value": 290.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "PCV",
+        "value": 46.2,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 93.3,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 30.4,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 31.4,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 11.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 56.9,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 33.2,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 6.92,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 3.77,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 1.01,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 21.5,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240504_008.pdf": {
+    "file": "patient1_thyroid_20240504_008.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-05-04",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH",
+        "value": 0.38,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 143.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 4.45,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.74,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 0.67,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240504_009.pdf": {
+    "file": "patient1_lipid_20240504_009.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-05-04",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 167.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 47.9,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 21.0,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 0.66,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 1.28,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient1_cbc_20240610_010.pdf": {
+    "file": "patient1_cbc_20240610_010.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-06-10",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 15.4,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 3.91,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 11.7,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 255.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 43.3,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 78.1,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 26.4,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.9,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 75.4,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 27.4,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 8.99,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 0.15,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.47,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 9.81,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240610_011.pdf": {
+    "file": "patient1_thyroid_20240610_011.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-06-10",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH",
+        "value": 3.18,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 130.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 9.76,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 4.17,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.37,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240610_012.pdf": {
+    "file": "patient1_lipid_20240610_012.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-06-10",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 226.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 121.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 66.7,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 19.2,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.28,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient1_cbc_20240711_013.pdf": {
+    "file": "patient1_cbc_20240711_013.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-07-11",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 8.67,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.93,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 6.13,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 56.7,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 46.3,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 78.8,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 31.0,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 32.6,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 17.0,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 49.9,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 33.1,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 6.22,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.4,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.52,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 10.5,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240711_014.pdf": {
+    "file": "patient1_thyroid_20240711_014.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-07-11",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 1.82,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 141.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 7.31,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 4.36,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.4,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240711_015.pdf": {
+    "file": "patient1_lipid_20240711_015.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-07-11",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "lipid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 235.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 73.9,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 55.7,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 63.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 27.3,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 2.66,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient1_cbc_20240803_016.pdf": {
+    "file": "patient1_cbc_20240803_016.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-08-03",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 15.9,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 4.52,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 11.2,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 263.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 57.2,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 86.2,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 34.2,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 31.9,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.0,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 58.5,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 30.6,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 6.25,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.22,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.25,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 11.9,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient1_thyroid_20240803_017.pdf": {
+    "file": "patient1_thyroid_20240803_017.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-08-03",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 2.22,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 118.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 7.61,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.55,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.3,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient1_lipid_20240803_018.pdf": {
+    "file": "patient1_lipid_20240803_018.pdf",
+    "patient_name": "Rajesh Kumar",
+    "date": "2024-08-03",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 102.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 126.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 98.3,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 55.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 21.1,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 2.9,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240204_019.pdf": {
+    "file": "patient2_cbc_20240204_019.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-04",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 15.5,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 5.08,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 12.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 254.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 44.3,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 88.6,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 30.3,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.4,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 13.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 46.7,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 31.8,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 4.36,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 3.36,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.65,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 9.35,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240204_020.pdf": {
+    "file": "patient2_liver_20240204_020.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-04",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT",
+        "value": 17.9,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 231.0,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 146.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.44,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.16,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 6.91,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 5.97,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.67,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.49,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 30.3,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240204_021.pdf": {
+    "file": "patient2_lipid_20240204_021.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-04",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 36.9,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 56.7,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 40.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 11.1,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 0.0,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240220_022.pdf": {
+    "file": "patient2_cbc_20240220_022.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-20",
+    "lab_name": "Core Diagnostics",
+    "report_type": "cbc",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hb",
+        "value": 15.1,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 5.29,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "Total Leucocyte Count",
+        "value": 6.46,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 340.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 32.6,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 90.1,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 30.6,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 35.1,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.3,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 58.9,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 30.6,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 0.11,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.31,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.26,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 9.67,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240220_023.pdf": {
+    "file": "patient2_liver_20240220_023.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-20",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 1.29,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 0.0,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 87.1,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.44,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 1.02,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.05,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.72,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 5.62,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 2.53,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 24.3,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240220_024.pdf": {
+    "file": "patient2_lipid_20240220_024.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-02-20",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "lipid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 73.3,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 54.7,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 27.6,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 2.48,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240310_025.pdf": {
+    "file": "patient2_cbc_20240310_025.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-03-10",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 11.7,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 4.88,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "Total Leucocyte Count",
+        "value": 2.63,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 291.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 42.9,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 87.3,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 31.0,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 34.3,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.3,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 56.5,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 35.1,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 3.78,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 4.16,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.37,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 4.76,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240310_026.pdf": {
+    "file": "patient2_liver_20240310_026.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-03-10",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT",
+        "value": 26.3,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 37.2,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 90.3,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.62,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.11,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.58,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.62,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.37,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.82,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 49.9,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240310_027.pdf": {
+    "file": "patient2_lipid_20240310_027.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-03-10",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 66.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 23.9,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 46.2,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 7.57,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240418_028.pdf": {
+    "file": "patient2_cbc_20240418_028.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-04-18",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hb",
+        "value": 14.7,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.86,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 6.89,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 258.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 46.9,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 95.7,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 25.7,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.9,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 12.6,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 56.3,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 34.7,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 8.14,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.59,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 1.12,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 11.9,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240418_029.pdf": {
+    "file": "patient2_liver_20240418_029.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-04-18",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 46.3,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 31.3,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 423.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 8.44,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.16,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.23,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 5.4,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.57,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.9,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 20.4,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240418_030.pdf": {
+    "file": "patient2_lipid_20240418_030.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-04-18",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 98.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 105.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL Cholesterol",
+        "value": 70.0,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 26.8,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 2.16,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240508_031.pdf": {
+    "file": "patient2_cbc_20240508_031.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-05-08",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 15.2,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 5.12,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 11.2,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 352.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 46.4,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 88.8,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 31.0,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.8,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.0,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 54.9,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 28.8,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 4.35,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.42,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 1.06,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 10.6,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240508_032.pdf": {
+    "file": "patient2_liver_20240508_032.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-05-08",
+    "lab_name": "Core Diagnostics",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 0.75,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 0.0,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 74.1,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.84,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.28,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.92,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.66,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 0.8,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 27.6,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240508_033.pdf": {
+    "file": "patient2_lipid_20240508_033.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-05-08",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 141.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 36.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 71.5,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 87.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 7.99,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 0.0,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient2_cbc_20240608_034.pdf": {
+    "file": "patient2_cbc_20240608_034.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-06-08",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 16.2,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "Red Blood Cells",
+        "value": 5.14,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "WBC",
+        "value": 6.78,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelets",
+        "value": 126.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 46.1,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 91.7,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 28.7,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.4,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 13.2,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 36.5,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 29.7,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 0.29,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 1.61,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.37,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 11.8,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient2_liver_20240608_035.pdf": {
+    "file": "patient2_liver_20240608_035.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-06-08",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "liver",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 26.7,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 31.9,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 94.5,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.65,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.31,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 5.91,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 3.12,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 3.66,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 2.02,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 2.87,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient2_lipid_20240608_036.pdf": {
+    "file": "patient2_lipid_20240608_036.pdf",
+    "patient_name": "Priya Sharma",
+    "date": "2024-06-08",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 114.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 78.1,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL Cholesterol",
+        "value": 66.2,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 98.7,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 35.6,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 3.08,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_lipid_20240227_037.pdf": {
+    "file": "patient3_lipid_20240227_037.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-02-27",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 77.6,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 50.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 61.9,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 155.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 1.37,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 1.62,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240227_038.pdf": {
+    "file": "patient3_diabetes_20240227_038.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-02-27",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "diabetes",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "Fasting Blood Sugar",
+        "value": 101.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "Post Prandial Blood Sugar",
+        "value": 107.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1C",
+        "value": 4.53,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient3_lipid_20240330_039.pdf": {
+    "file": "patient3_lipid_20240330_039.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-03-30",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL Cholesterol",
+        "value": 65.4,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 75.7,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 9.18,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 1.37,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240330_040.pdf": {
+    "file": "patient3_diabetes_20240330_040.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-03-30",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "diabetes",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "Fasting Blood Sugar",
+        "value": 100.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "Post Prandial Blood Sugar",
+        "value": 121.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1c",
+        "value": 5.77,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient3_lipid_20240501_041.pdf": {
+    "file": "patient3_lipid_20240501_041.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-05-01",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 99.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 64.8,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 70.4,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 99.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 19.4,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 5.15,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240501_042.pdf": {
+    "file": "patient3_diabetes_20240501_042.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-05-01",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "diabetes",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "Fasting Blood Sugar",
+        "value": 83.7,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "PP Glucose",
+        "value": 56.4,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1c",
+        "value": 4.95,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient3_lipid_20240610_043.pdf": {
+    "file": "patient3_lipid_20240610_043.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-06-10",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "lipid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 110.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 67.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 31.8,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 119.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 24.9,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.28,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240610_044.pdf": {
+    "file": "patient3_diabetes_20240610_044.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-06-10",
+    "lab_name": "SRL Diagnostics",
+    "report_type": "diabetes",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "Fasting Blood Sugar",
+        "value": 64.7,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "PP Glucose",
+        "value": 64.7,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1C",
+        "value": 4.58,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient3_lipid_20240720_045.pdf": {
+    "file": "patient3_lipid_20240720_045.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-07-20",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 126.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 40.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL Cholesterol",
+        "value": 62.6,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 1.46,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 1.81,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240720_046.pdf": {
+    "file": "patient3_diabetes_20240720_046.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-07-20",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "diabetes",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "FBS",
+        "value": 78.9,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "PP Glucose",
+        "value": 230.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1c",
+        "value": 3.99,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient3_lipid_20240826_047.pdf": {
+    "file": "patient3_lipid_20240826_047.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-08-26",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 111.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 64.8,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL Cholesterol",
+        "value": 67.9,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 44.1,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 26.0,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 5.84,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient3_diabetes_20240826_048.pdf": {
+    "file": "patient3_diabetes_20240826_048.pdf",
+    "patient_name": "Amit Patel",
+    "date": "2024-08-26",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "diabetes",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "fasting_glucose",
+        "display_name": "FBS",
+        "value": 89.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 100.0"
+      },
+      {
+        "canonical_name": "pp_glucose",
+        "display_name": "PP Glucose",
+        "value": 111.0,
+        "unit": "mg/dL",
+        "ref_range": "70.0 - 140.0"
+      },
+      {
+        "canonical_name": "hba1c",
+        "display_name": "HbA1C",
+        "value": 5.8,
+        "unit": "%",
+        "ref_range": "4.0 - 5.6"
+      }
+    ]
+  },
+  "patient4_liver_20240216_049.pdf": {
+    "file": "patient4_liver_20240216_049.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-02-16",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "liver",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 17.7,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 21.7,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 120.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.67,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.14,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.14,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 6.69,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 4.72,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.9,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 35.7,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240216_050.pdf": {
+    "file": "patient4_cbc_20240216_050.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-02-16",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 15.3,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.78,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 7.49,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelets",
+        "value": 265.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 41.5,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 91.5,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 28.1,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.8,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 9.28,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 50.8,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 30.5,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 19.9,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.77,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.34,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 6.69,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240216_051.pdf": {
+    "file": "patient4_thyroid_20240216_051.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-02-16",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 4.47,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 247.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 18.2,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 3.07,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.19,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240321_052.pdf": {
+    "file": "patient4_liver_20240321_052.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-03-21",
+    "lab_name": "Core Diagnostics",
+    "report_type": "liver",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 4.09,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 39.2,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 85.4,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 1.26,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.16,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 8.62,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.35,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.75,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 2.16,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 49.5,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240321_053.pdf": {
+    "file": "patient4_cbc_20240321_053.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-03-21",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 13.9,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 7.19,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "WBC Count",
+        "value": 8.1,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 277.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 47.4,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 87.9,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 33.4,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.6,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 13.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 60.8,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 33.2,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 4.39,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.26,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.0,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 0.0,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240321_054.pdf": {
+    "file": "patient4_thyroid_20240321_054.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-03-21",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH",
+        "value": 2.39,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 139.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 6.76,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 2.02,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.34,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240503_055.pdf": {
+    "file": "patient4_liver_20240503_055.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-05-03",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "liver",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT",
+        "value": 22.2,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 42.0,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 74.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.04,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.14,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.13,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.52,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.84,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.81,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 30.0,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240503_056.pdf": {
+    "file": "patient4_cbc_20240503_056.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-05-03",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 18.4,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 6.17,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 8.34,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 430.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "Hematocrit",
+        "value": 41.8,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 115.0,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 29.5,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 34.5,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 23.3,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 32.6,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 5.1,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 4.08,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.26,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 20.1,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240503_057.pdf": {
+    "file": "patient4_thyroid_20240503_057.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-05-03",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 2.67,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 303.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 9.35,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.64,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.47,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240610_058.pdf": {
+    "file": "patient4_liver_20240610_058.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-10",
+    "lab_name": "Core Diagnostics",
+    "report_type": "liver",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 27.1,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 32.7,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 132.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 1.07,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.15,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 5.77,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.63,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.76,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.78,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 35.0,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240610_059.pdf": {
+    "file": "patient4_cbc_20240610_059.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-10",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Haemoglobin",
+        "value": 11.2,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.78,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "WBC Count",
+        "value": 7.44,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 401.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 41.6,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "MCV",
+        "value": 87.5,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 28.7,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 33.6,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 12.8,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 55.2,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 19.2,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 5.98,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 4.22,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.48,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 12.8,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240610_060.pdf": {
+    "file": "patient4_thyroid_20240610_060.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-10",
+    "lab_name": "Core Diagnostics",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 2.64,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 135.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 12.1,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.5,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.1,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240630_061.pdf": {
+    "file": "patient4_liver_20240630_061.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-30",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT",
+        "value": 14.8,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 26.1,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 73.1,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.77,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.19,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 6.74,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 3.15,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.61,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.39,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 39.2,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240630_062.pdf": {
+    "file": "patient4_cbc_20240630_062.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-30",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "cbc",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 14.4,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 5.57,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 7.16,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "PLT",
+        "value": 340.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "PCV",
+        "value": 32.6,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 93.8,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 30.6,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 34.6,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 15.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 51.4,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 25.1,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 4.65,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.73,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.3,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 10.0,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240630_063.pdf": {
+    "file": "patient4_thyroid_20240630_063.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-06-30",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 2.09,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 168.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 7.4,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.27,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.18,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240817_064.pdf": {
+    "file": "patient4_liver_20240817_064.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-08-17",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "liver",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 29.7,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 35.9,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 484.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 1.07,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.13,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.44,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.44,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.69,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 0.16,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240817_065.pdf": {
+    "file": "patient4_cbc_20240817_065.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-08-17",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "cbc",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 14.7,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 6.89,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "TLC",
+        "value": 6.18,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelet Count",
+        "value": 270.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "PCV",
+        "value": 40.9,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 95.3,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "MCH",
+        "value": 35.0,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 35.4,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.6,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 63.4,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 53.9,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 5.07,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 4.12,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.0,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "ESR",
+        "value": 23.2,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240817_066.pdf": {
+    "file": "patient4_thyroid_20240817_066.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-08-17",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 1.75,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 157.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 7.24,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 1.7,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.32,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240906_067.pdf": {
+    "file": "patient4_liver_20240906_067.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-06",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT",
+        "value": 26.0,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 36.6,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 67.7,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.35,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.07,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.46,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.29,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 1.91,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 0.94,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 30.2,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240906_068.pdf": {
+    "file": "patient4_cbc_20240906_068.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-06",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 15.1,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC Count",
+        "value": 6.61,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "WBC Count",
+        "value": 3.68,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelets",
+        "value": 264.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 54.4,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 94.3,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 29.8,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 34.9,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW-CV",
+        "value": 13.2,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophils",
+        "value": 50.7,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocytes",
+        "value": 31.4,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 9.69,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.28,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.34,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 7.98,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240906_069.pdf": {
+    "file": "patient4_thyroid_20240906_069.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-06",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 0.01,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 164.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 7.65,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 4.55,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.14,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient4_liver_20240928_070.pdf": {
+    "file": "patient4_liver_20240928_070.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-28",
+    "lab_name": "SRL Diagnostics",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 24.6,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 0.06,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 131.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.14,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 8.32,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.06,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.45,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.56,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 3.39,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient4_cbc_20240928_071.pdf": {
+    "file": "patient4_cbc_20240928_071.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-28",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "cbc",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "hemoglobin",
+        "display_name": "Hemoglobin",
+        "value": 14.0,
+        "unit": "g/dL",
+        "ref_range": "12.0 - 17.5"
+      },
+      {
+        "canonical_name": "rbc_count",
+        "display_name": "RBC",
+        "value": 4.56,
+        "unit": "million/\u00b5L",
+        "ref_range": "4.0 - 5.9"
+      },
+      {
+        "canonical_name": "wbc_count",
+        "display_name": "Total Leucocyte Count",
+        "value": 5.45,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "4.0 - 11.0"
+      },
+      {
+        "canonical_name": "platelet_count",
+        "display_name": "Platelets",
+        "value": 271.0,
+        "unit": "\u00d710\u00b3/\u00b5L",
+        "ref_range": "150.0 - 400.0"
+      },
+      {
+        "canonical_name": "hematocrit",
+        "display_name": "HCT",
+        "value": 50.2,
+        "unit": "%",
+        "ref_range": "36.0 - 54.0"
+      },
+      {
+        "canonical_name": "mcv",
+        "display_name": "Mean Corpuscular Volume",
+        "value": 83.9,
+        "unit": "fL",
+        "ref_range": "80.0 - 100.0"
+      },
+      {
+        "canonical_name": "mch",
+        "display_name": "Mean Corpuscular Hemoglobin",
+        "value": 37.1,
+        "unit": "pg",
+        "ref_range": "27.0 - 33.0"
+      },
+      {
+        "canonical_name": "mchc",
+        "display_name": "MCHC",
+        "value": 31.5,
+        "unit": "g/dL",
+        "ref_range": "32.0 - 36.0"
+      },
+      {
+        "canonical_name": "rdw",
+        "display_name": "RDW",
+        "value": 11.1,
+        "unit": "%",
+        "ref_range": "11.5 - 14.5"
+      },
+      {
+        "canonical_name": "neutrophils",
+        "display_name": "Neutrophil %",
+        "value": 62.4,
+        "unit": "%",
+        "ref_range": "40.0 - 70.0"
+      },
+      {
+        "canonical_name": "lymphocytes",
+        "display_name": "Lymphocyte %",
+        "value": 13.3,
+        "unit": "%",
+        "ref_range": "20.0 - 40.0"
+      },
+      {
+        "canonical_name": "monocytes",
+        "display_name": "Monocytes",
+        "value": 5.63,
+        "unit": "%",
+        "ref_range": "2.0 - 8.0"
+      },
+      {
+        "canonical_name": "eosinophils",
+        "display_name": "Eosinophils",
+        "value": 2.68,
+        "unit": "%",
+        "ref_range": "1.0 - 4.0"
+      },
+      {
+        "canonical_name": "basophils",
+        "display_name": "Basophils",
+        "value": 0.35,
+        "unit": "%",
+        "ref_range": "0.0 - 1.0"
+      },
+      {
+        "canonical_name": "esr",
+        "display_name": "Erythrocyte Sedimentation Rate",
+        "value": 11.6,
+        "unit": "mm/hr",
+        "ref_range": "0.0 - 20.0"
+      }
+    ]
+  },
+  "patient4_thyroid_20240928_072.pdf": {
+    "file": "patient4_thyroid_20240928_072.pdf",
+    "patient_name": "Sunita Gupta",
+    "date": "2024-09-28",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 2.73,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 149.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 7.63,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 3.32,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.35,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient5_lipid_20240131_073.pdf": {
+    "file": "patient5_lipid_20240131_073.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-01-31",
+    "lab_name": "Metropolis Healthcare Lab",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 61.9,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 37.3,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 70.8,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 144.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 14.3,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 5.78,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20240327_074.pdf": {
+    "file": "patient5_lipid_20240327_074.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-03-27",
+    "lab_name": "SRL Diagnostics",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 69.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 63.5,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 152.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 2.02,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.51,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20240501_075.pdf": {
+    "file": "patient5_lipid_20240501_075.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-05-01",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 107.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL Cholesterol",
+        "value": 57.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 21.4,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 112.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 21.3,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 3.49,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20240626_076.pdf": {
+    "file": "patient5_lipid_20240626_076.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-06-26",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 225.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 35.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 64.7,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 216.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL",
+        "value": 25.9,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 0.0,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20240731_077.pdf": {
+    "file": "patient5_lipid_20240731_077.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-07-31",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 96.2,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 104.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL-C",
+        "value": 63.9,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "Triglycerides",
+        "value": 177.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 32.5,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.63,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20240907_078.pdf": {
+    "file": "patient5_lipid_20240907_078.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-09-07",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "lipid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 175.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 30.5,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 37.4,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 82.4,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 21.3,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 1.9,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20241102_079.pdf": {
+    "file": "patient5_lipid_20241102_079.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-11-02",
+    "lab_name": "Apollo Diagnostic Centre",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Total Cholesterol",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL-C",
+        "value": 37.7,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 54.8,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 113.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 52.0,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "TC/HDL Ratio",
+        "value": 2.67,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient5_lipid_20241129_080.pdf": {
+    "file": "patient5_lipid_20241129_080.pdf",
+    "patient_name": "Vikram Singh",
+    "date": "2024-11-29",
+    "lab_name": "Suburban Diagnostics",
+    "report_type": "lipid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "total_cholesterol",
+        "display_name": "Cholesterol",
+        "value": 83.6,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 200.0"
+      },
+      {
+        "canonical_name": "ldl_cholesterol",
+        "display_name": "LDL",
+        "value": 21.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 100.0"
+      },
+      {
+        "canonical_name": "hdl_cholesterol",
+        "display_name": "HDL",
+        "value": 26.1,
+        "unit": "mg/dL",
+        "ref_range": "40.0 - 90.0"
+      },
+      {
+        "canonical_name": "triglycerides",
+        "display_name": "TG",
+        "value": 69.4,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 150.0"
+      },
+      {
+        "canonical_name": "vldl_cholesterol",
+        "display_name": "VLDL Cholesterol",
+        "value": 59.1,
+        "unit": "mg/dL",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "cholesterol_hdl_ratio",
+        "display_name": "Total Cholesterol/HDL Ratio",
+        "value": 2.28,
+        "unit": "ratio",
+        "ref_range": "0.0 - 5.0"
+      }
+    ]
+  },
+  "patient6_liver_20240329_081.pdf": {
+    "file": "patient6_liver_20240329_081.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-03-29",
+    "lab_name": "Core Diagnostics",
+    "report_type": "liver",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 20.7,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 3.89,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 106.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.1,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.14,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 8.63,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.31,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.65,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.73,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 26.9,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20240329_082.pdf": {
+    "file": "patient6_thyroid_20240329_082.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-03-29",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 2.1,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 149.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Thyroxine",
+        "value": 12.8,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 2.66,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 0.79,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20240507_083.pdf": {
+    "file": "patient6_liver_20240507_083.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-05-07",
+    "lab_name": "SRL Diagnostics",
+    "report_type": "liver",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 104.0,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 31.6,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 62.7,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.63,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.17,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.17,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.55,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.46,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.82,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 55.3,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20240507_084.pdf": {
+    "file": "patient6_thyroid_20240507_084.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-05-07",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 12.0,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "T3",
+        "value": 73.6,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 8.24,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 2.55,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.41,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20240628_085.pdf": {
+    "file": "patient6_liver_20240628_085.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-06-28",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 33.0,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 122.0,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 42.9,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.69,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 5.82,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.29,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.7,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.49,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 72.0,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20240628_086.pdf": {
+    "file": "patient6_thyroid_20240628_086.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-06-28",
+    "lab_name": "Thyrocare Technologies",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH",
+        "value": 2.89,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 142.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 4.71,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.2,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.25,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20240801_087.pdf": {
+    "file": "patient6_liver_20240801_087.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-08-01",
+    "lab_name": "Dr. Lal PathLabs",
+    "report_type": "liver",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 16.6,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "ALT",
+        "value": 33.5,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 167.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.09,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.03,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 6.99,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 4.22,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 3.69,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.56,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 21.7,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20240801_088.pdf": {
+    "file": "patient6_thyroid_20240801_088.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-08-01",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 2.12,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 121.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 12.9,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 4.77,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.35,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20240922_089.pdf": {
+    "file": "patient6_liver_20240922_089.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-09-22",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 23.5,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT (ALT)",
+        "value": 57.9,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 114.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Bilirubin Total",
+        "value": 0.65,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 7.49,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 3.21,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 3.6,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 0.72,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 23.2,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20240922_090.pdf": {
+    "file": "patient6_thyroid_20240922_090.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-09-22",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 0.21,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 165.0,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 4.06,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.4,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.82,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20241118_091.pdf": {
+    "file": "patient6_liver_20241118_091.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-11-18",
+    "lab_name": "MedTech Reference Laboratory",
+    "report_type": "liver",
+    "layout": "kv",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "AST",
+        "value": 23.1,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 36.7,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "Alkaline Phosphatase",
+        "value": 93.9,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.51,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.16,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 5.65,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 5.51,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 2.36,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "Albumin/Globulin Ratio",
+        "value": 1.86,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "Gamma GT",
+        "value": 23.7,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20241118_092.pdf": {
+    "file": "patient6_thyroid_20241118_092.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-11-18",
+    "lab_name": "City Path Labs & Diagnostics",
+    "report_type": "thyroid",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "TSH (Ultrasensitive)",
+        "value": 0.07,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Triiodothyronine",
+        "value": 71.5,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "Total T4",
+        "value": 7.41,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "FT3",
+        "value": 3.07,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "FT4",
+        "value": 1.25,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  },
+  "patient6_liver_20241204_093.pdf": {
+    "file": "patient6_liver_20241204_093.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-12-04",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "liver",
+    "layout": "table",
+    "parameters": [
+      {
+        "canonical_name": "sgot_ast",
+        "display_name": "SGOT (AST)",
+        "value": 25.2,
+        "unit": "U/L",
+        "ref_range": "5.0 - 40.0"
+      },
+      {
+        "canonical_name": "sgpt_alt",
+        "display_name": "SGPT",
+        "value": 98.5,
+        "unit": "U/L",
+        "ref_range": "7.0 - 56.0"
+      },
+      {
+        "canonical_name": "alkaline_phosphatase",
+        "display_name": "ALP",
+        "value": 126.0,
+        "unit": "U/L",
+        "ref_range": "44.0 - 147.0"
+      },
+      {
+        "canonical_name": "total_bilirubin",
+        "display_name": "Total Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.1 - 1.2"
+      },
+      {
+        "canonical_name": "direct_bilirubin",
+        "display_name": "Direct Bilirubin",
+        "value": 0.0,
+        "unit": "mg/dL",
+        "ref_range": "0.0 - 0.3"
+      },
+      {
+        "canonical_name": "total_protein",
+        "display_name": "Total Protein",
+        "value": 8.4,
+        "unit": "g/dL",
+        "ref_range": "6.0 - 8.3"
+      },
+      {
+        "canonical_name": "albumin",
+        "display_name": "Albumin",
+        "value": 3.78,
+        "unit": "g/dL",
+        "ref_range": "3.5 - 5.5"
+      },
+      {
+        "canonical_name": "globulin",
+        "display_name": "Globulin",
+        "value": 4.42,
+        "unit": "g/dL",
+        "ref_range": "2.0 - 3.5"
+      },
+      {
+        "canonical_name": "ag_ratio",
+        "display_name": "A/G Ratio",
+        "value": 1.95,
+        "unit": "ratio",
+        "ref_range": "1.0 - 2.5"
+      },
+      {
+        "canonical_name": "ggt",
+        "display_name": "GGT",
+        "value": 34.8,
+        "unit": "U/L",
+        "ref_range": "9.0 - 48.0"
+      }
+    ]
+  },
+  "patient6_thyroid_20241204_094.pdf": {
+    "file": "patient6_thyroid_20241204_094.pdf",
+    "patient_name": "Meena Rao",
+    "date": "2024-12-04",
+    "lab_name": "HealthCare Diagnostics Pvt Ltd",
+    "report_type": "thyroid",
+    "layout": "mixed",
+    "parameters": [
+      {
+        "canonical_name": "tsh",
+        "display_name": "Thyroid Stimulating Hormone",
+        "value": 4.67,
+        "unit": "\u00b5IU/mL",
+        "ref_range": "0.4 - 4.0"
+      },
+      {
+        "canonical_name": "t3",
+        "display_name": "Total T3",
+        "value": 78.1,
+        "unit": "ng/dL",
+        "ref_range": "80.0 - 200.0"
+      },
+      {
+        "canonical_name": "t4",
+        "display_name": "T4",
+        "value": 9.55,
+        "unit": "\u00b5g/dL",
+        "ref_range": "5.0 - 12.0"
+      },
+      {
+        "canonical_name": "free_t3",
+        "display_name": "Free T3",
+        "value": 3.55,
+        "unit": "pg/mL",
+        "ref_range": "2.0 - 4.4"
+      },
+      {
+        "canonical_name": "free_t4",
+        "display_name": "Free T4",
+        "value": 1.26,
+        "unit": "ng/dL",
+        "ref_range": "0.8 - 1.8"
+      }
+    ]
+  }
+}

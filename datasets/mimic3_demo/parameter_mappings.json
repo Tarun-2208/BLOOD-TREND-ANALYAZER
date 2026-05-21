@@ -1,0 +1,6382 @@
+{
+  "parameters": [
+    {
+      "label": "SPECIMEN TYPE",
+      "fluid": "BLOOD",
+      "category": "BLOOD GAS"
+    },
+    {
+      "label": "Alveolar-arterial Gradient",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Base Excess",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Calculated Bicarbonate, Whole Blood",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Calculated Total CO2",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Carboxyhemoglobin",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Chloride, Whole Blood",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Comments",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Free Calcium",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Glucose",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Hematocrit, Calculated",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Hemoglobin",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Intubated",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Lactate",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Methemoglobin",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "O2 Flow",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Oxygen",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Oxygen Saturation",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pCO2",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "PEEP",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pH",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pO2",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Potassium, Whole Blood",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Required O2",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Sodium, Whole Blood",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Temperature",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Tidal Volume",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Ventilation Rate",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Ventilator",
+      "fluid": "Blood",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Fluid Type",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pCO2, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pH",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "pO2, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Potassium",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Sodium, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Blood Gas"
+    },
+    {
+      "label": "Albumin, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Total, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lactate Dehydrogenase, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lipase, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Miscellaneous, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Osmolality, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Triglycerides, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urea Nitrogen, Ascites",
+      "fluid": "Ascites",
+      "category": "Chemistry"
+    },
+    {
+      "label": "% Hemoglobin A1c",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "25-OH Vitamin D",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Absolute A1c",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Absolute Hemoglobin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Acetaminophen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Acetone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Acid Phosphatase",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Acid Phosphatase, Non-Prostatic",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "AFP, Maternal Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Alanine Aminotransferase (ALT)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Alkaline Phosphatase",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Alpha-Fetoprotein",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amikacin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Ammonia",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anion Gap",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-DGP (IgA/IgG)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Gliadin Antibody, IgA",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Mitochondrial Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Neutrophil Cytoplasmic Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Nuclear Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Nuclear Antibody, Titer",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Parietal Cell Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Smooth Muscle Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Anti-Thyroglobulin Antibodies",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Asparate Aminotransferase (AST)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Barbiturate Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Benzodiazepine Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Beta-2 Microglobulin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Direct",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Indirect",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Total",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Blood Culture Hold",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Blue Top Hold",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Blue Top Hold Frozen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "C-Reactive Protein",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "C3",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "C4",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "CA-125",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calcium, Total",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calculated Free Testosterone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calculated TBG",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calculated Thyroxine (T4) Index",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Call",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cancer Antigen 27.29",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Carbamazepine",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Carcinoembyronic Antigen (CEA)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Centromere",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol Ratio (Total/HDL)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, HDL",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, LDL, Calculated",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, LDL, Measured",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, Total",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "CK-MB Index",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cortisol",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatine Kinase (CK)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatine Kinase, MB Isoenzyme",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cryoglobulin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cyclosporin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "D-Dimer",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "DHEA-Sulfate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Digoxin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Double Stranded DNA",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "EDTA Hold",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Estimated GFR (MDRD equation)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Estradiol",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Ethanol",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Fax",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Ferritin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Folate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Follicle Stimulating Hormone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Gamma Glutamyltransferase",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Gastrin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Gentamicin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Globulin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Gray Top Hold (plasma)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Green Top Hold (plasma)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "H",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Haptoglobin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "HCG, Maternal Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis A Virus Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis A Virus IgM Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis B Core Antibody, IgM",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis B Surface Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis B Surface Antigen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis B Virus Core Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Hepatitis C Virus Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "HIV Antibody",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Homocysteine",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Human Chorionic Gonadotropin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "I",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Immunofixation",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Immunoglobulin A",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Immunoglobulin G",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Immunoglobulin M",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Iron",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Iron Binding Capacity, Total",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lactate Dehydrogenase (LD)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Light Green Top Hold",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lipase",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lithium",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Luteinizing Hormone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Macro Prolactin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Magnesium",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Methotrexate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "N-Acetylprocainamide (NAPA)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "NTproBNP",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Osmolality, Measured",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Parathyroid Hormone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phenobarbital",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phenytoin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phenytoin, Free",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phenytoin, Percent Free",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phosphate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Procainamide",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Prolactin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Prostate Specific Antigen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Protein Electrophoresis",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Protein, Total",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Quinidine",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Rapamycin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Red Top Hold",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Rheumatoid Factor",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Salicylate",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sex Hormone Binding Globulin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Stat",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Study Tubes",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "tacroFK",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Testosterone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Testosterone, Free",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Theophylline",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Thyroglobulin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Thyroid Peroxidase Antibodies",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Thyroid Stimulating Hormone",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Thyroxine (T4)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Thyroxine (T4), Free",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Tissue Transglutaminase Ab, IgA",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Tobramycin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Transferrin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Tricyclic Antidepressant Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Triglycerides",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Triiodothyronine (T3)",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Troponin I",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Troponin T",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "UE3, Maternal Screen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Uptake Ratio",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urea Nitrogen",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Uric Acid",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Valproic Acid",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Vancomycin",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Vitamin B12",
+      "fluid": "Blood",
+      "category": "Chemistry"
+    },
+    {
+      "label": "<Albumin>",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Total, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lactate Dehydrogenase, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Miscellaneous, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "PEP, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "LD, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate, Other Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Total, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calcium, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "FetalFN",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "LD, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lipase, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Magnesium, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Miscellaneous, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Osmolality, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phosphate, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Triglycer",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urea Nitrogen, Body Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bilirubin, Total, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cholesterol, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lactate Dehydrogenase, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Lipase, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Miscellaneous, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Triglycerides, Pleural",
+      "fluid": "Pleural",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate, Stool",
+      "fluid": "Stool",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, Stool",
+      "fluid": "Stool",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Osmolality, Stool",
+      "fluid": "Stool",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium, Stool",
+      "fluid": "Stool",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium, Stool",
+      "fluid": "Stool",
+      "category": "Chemistry"
+    },
+    {
+      "label": "24 hr Calcium",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "24 hr Creatinine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "24 hr Protein",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Albumin/Creatinine, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amphetamine Screen, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Amylase/Creatinine Ratio, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Barbiturate Screen, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Benzodiazepine Screen, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Bicarbonate, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Calcium, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Chloride, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Cocaine, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine Clearance",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Serum",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Creatinine, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Ethanol, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Glucose, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "HCG, Urine, Qualitative",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Immunofixation, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Length of Urine Collection",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Magnesium, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Marijuana",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Methadone, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Myoglobin, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Opiate Screen, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Osmolality, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "pH",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Phosphate, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Porphobilinogen Screen",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Potassium, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Prot. Electrophoresis, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Protein/Creatinine Ratio",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Sodium, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Collection Time",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Total Protein, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Uhold",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urea Nitrogen, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Uric Acid, Urine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urine Creatinine",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urine tube, held",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urine Volume",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Urine Volume, Total",
+      "fluid": "Urine",
+      "category": "Chemistry"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blasts",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit, Ascites",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrophage",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Mesothelial Cell",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Myelocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Nucleated RBC",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Plasma",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polys",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Promyelocytes",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC, Ascites",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC, Ascites",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Young",
+      "fluid": "Ascites",
+      "category": "Hematology"
+    },
+    {
+      "label": "Absolute CD3 Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Absolute CD4 Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Absolute CD8 Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Absolute Lymphocyte Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Acanthocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "ADP",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Alpha Antiplasmin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Anisocytosis",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Anticardiolipin Antibody IgG",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Anticardiolipin Antibody IgM",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Antithrombin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "APT Test",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Arachadonic Acid",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophilic Stippling",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bite Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blasts",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bleeding Time",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blood Parasite Smear",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Burr Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD10",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD103",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD117",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD11c",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD13",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD138",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD14",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD15",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16/56",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16/56 Absolute Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16/56%",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD19",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD19 %",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD19 Absolute Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD2",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD20",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD20 %",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD20 Absolute Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD22",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD23",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD25",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD3 %",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD3 Absolute Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD3 Cells, Percent",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD33",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD34",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD38",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD4 Cells, Percent",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD4/CD8 Ratio",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD41",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD45",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD5",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD5 %",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD5 Absolute Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD55",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD56",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD57",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD59",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD64",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD7",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD71",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD8 Cells, Percent",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Collagen",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "D-Dimer",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Elliptocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Envelope Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophil Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Epinepherine",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor II",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor IX",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor V",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor VII",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor VIII",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor VIII Inhibitor",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor X",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor XI",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor XII",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Factor XIII",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Fetal Hemoglobin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Fibrin Degradation Products",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Fibrinogen, Functional",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "FMC-7",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Fragmented Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Glyco A",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Granulocyte Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "H/O Smear",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Heinz Body Prep",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemoglobin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemoglobin A2",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemoglobin C",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemoglobin F",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemogloblin A",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemogloblin S",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Heparin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Heparin, LMW",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "HLA-DR",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Howell-Jolly Bodies",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hypersegmented Neutrophils",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hypochromia",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Immunophenotyping",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Inhibitor Screen",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Inpatient Hematology/Oncology Smear",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "INR(PT)",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Kappa",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lambda",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Large Platelets",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Leukocyte Alkaline Phosphatase",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "LUC",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lupus Anticoagulant",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes, Percent",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "MacroOvalocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "MCH",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "MCHC",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "MCV",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Microcytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monocyte Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Myelocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Neutrophils",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Nucleated Red Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Osmotic Fragility",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Ovalocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Pappenheimer Bodies",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Pencil Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Plasma Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Platelet Clumps",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Platelet Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Platelet Smear",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Poikilocytosis",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polychromasia",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Promyelocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Protein C, Antigen",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Protein C, Functional",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Protein S, Antigen",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Protein S, Functional",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "PT",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "PTT",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Quantitative G6PD",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "RDW",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Red Blood Cell Fragments",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Red Blood Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reptilase Time",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reptilase Time Control",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reticulocyte Count, Absolute",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reticulocyte Count, Automated",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reticulocyte Count, Manual",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reticulocyte, Cellular Hemoglobin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Ristocetin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Schistocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sedimentation Rate",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Serum Viscosity",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sickle Cell Preparation",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sickle Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Spherocytes",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sugar Water Test",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Target Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "TdT",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Teardrop Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Thrombin",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Von Willebrand Factor Activity",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Von Willebrand Factor Antigen",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC Count",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "White Blood Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "Young Cells",
+      "fluid": "Blood",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD10",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD103",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD117",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD11c",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD13",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD138",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD14",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD15",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16/56",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD19",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD2",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD20",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD22",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD23",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD25",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD3",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD33",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD34",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD38",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD4",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD41",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD45",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD5",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD55",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD56",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD57",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD59",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD64",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD7",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD71",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD8",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "FMC-7",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Glyco A",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "HLA-DR",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Immunophenotyping",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Iron Stain",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Kappa",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lambda",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Wright Giemsa",
+      "fluid": "Bone Marrow",
+      "category": "Hematology"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blasts",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hypersegmented Neutrophils",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Immunophenotyping",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphs",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrophage",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Mesothelial cells",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monocytes",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Myelocytes",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "NRBC",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Plasma",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polys",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Promyelocytes",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC, CSF",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Young",
+      "fluid": "Cerebrospinal Fluid (CSF)",
+      "category": "Hematology"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Joint Crystals, Birefringence",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Joint Crystals, Comment",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Joint Crystals, Location",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Joint Crystals, Number",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Joint Crystals, Shape",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrophage",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Mesothelial Cells",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monocytes",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "NRBC",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polys",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC, Joint Fluid",
+      "fluid": "Joint Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD10",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD103",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD117",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD11c",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD13",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD138",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD14",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD15",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD16/56",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD19",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD2",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD20",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD22",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD23",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD25",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD3",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD33",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD34",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD38",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD4",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD4/CD8 Ratio",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD41",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD45",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD5",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD56",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD57",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD64",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD7",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD71",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "CD8",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "FMC-7",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Glyco A",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit, Other Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "HLA-DR",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Immunophenotyping",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Kappa",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lambda",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrophage",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Mesothelial cells",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monos",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Myelocytes",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "NRBC",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other Cell",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Plasma",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polys",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Promyelocytes",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC, Other Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC, Other Fluid",
+      "fluid": "Other Body Fluid",
+      "category": "Hematology"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bands",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Basophils",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blasts",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit, Pleural",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Lymphocytes",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Macrophages",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Mesothelial Cells",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Metamyelocytes",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Monos",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Myelocytes",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "NRBC",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Other",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Plasma Cells",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Polys",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Promyelocytes",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC, Pleural",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC, Pleural",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Young Cells",
+      "fluid": "Pleural",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blood, Occult",
+      "fluid": "Stool",
+      "category": "Hematology"
+    },
+    {
+      "label": "Ammonium Biurate",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Amorphous Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bacteria",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bilirubin",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Bilirubin Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Blood",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Broad Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Calcium Carbonate Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Calcium Oxalate Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Calcium Phosphate Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Cellular Cast",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Cholesterol Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Cysteine Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Eosinophils",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Epithelial Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Epithelial Cells",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Free Fat",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Glucose",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Granular Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hematocrit",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hemosiderin",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hyaline Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Hyphenated Yeast",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Ketone",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Leucine Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Leukocytes",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Nitrite",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Non-squamous Epithelial Cells",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "NonSquamous Epithelial Cell",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Oval Fat Body",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "pH",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Protein",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "RBC Clumps",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Reducing Substances, Urine",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Renal Epithelial Cells",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Specific Gravity",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sperm",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Sulfonamides",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Transitional Epithelial Cells",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Trichomonas",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Triple Phosphate Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Tyrosine Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Uric Acid Crystals",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Appearance",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Casts, Other",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Color",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Comments",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Crystals, Other",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Fat Bodies",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Mucous",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urine Specimen Type",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Urobilinogen",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Waxy Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC Casts",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "WBC Clumps",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "Yeast",
+      "fluid": "Urine",
+      "category": "Hematology"
+    },
+    {
+      "label": "ANTI-MC",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "ACID PHOSPHATASE, PROSTATIC",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "PG",
+      "fluid": "OTHER BODY FLUID",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "GR HOLD",
+      "fluid": "URINE",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "FATTY",
+      "fluid": "URINE",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "Billed",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "FRUCAMN+",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "MS-DIA",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "STDY HOLD",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "Estimated Actual Glucose",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "AF-AFP",
+      "fluid": "OTHER BODY FLUID",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "STDYURINE",
+      "fluid": "URINE",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "PLASMGN",
+      "fluid": "BLOOD",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "WBCP",
+      "fluid": "BLOOD",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "MYELOS",
+      "fluid": "JOINT FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "CD55",
+      "fluid": "OTHER BODY FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "CD59",
+      "fluid": "OTHER BODY FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "TDT",
+      "fluid": "OTHER BODY FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "PROBLEM SPECIMEN",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "PROBLEM SPECIMEN",
+      "fluid": "BLOOD",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "PROBLEM SPECIMEN",
+      "fluid": "URINE",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "BLOOD",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "OTHER BODY FLUID",
+      "category": "BLOOD GAS"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "BLOOD",
+      "category": "BLOOD GAS"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "CSF",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "OTHER BODY FLUID",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "URINE",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "ASCITES",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "BLOOD",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "OTHER BODY FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "STOOL",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "URINE",
+      "category": "CHEMISTRY"
+    },
+    {
+      "label": "VOIDED SPECIMEN",
+      "fluid": "JOINT FLUID",
+      "category": "HEMATOLOGY"
+    },
+    {
+      "label": "SURFACTANT ALBUMIN RATIO",
+      "fluid": "OTHER BODY FLUID",
+      "category": "CHEMISTRY"
+    }
+  ],
+  "stats": [
+    {
+      "label": "% Hemoglobin A1c",
+      "count": 23,
+      "min": 4.9,
+      "max": 10.8,
+      "unit": "%"
+    },
+    {
+      "label": "25-OH Vitamin D",
+      "count": 1,
+      "min": 24.0,
+      "max": 24.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Absolute A1c",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Absolute CD3 Count",
+      "count": 1,
+      "min": 1168.0,
+      "max": 1168.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Absolute CD4 Count",
+      "count": 1,
+      "min": 525.0,
+      "max": 525.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Absolute CD8 Count",
+      "count": 1,
+      "min": 602.0,
+      "max": 602.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Absolute Hemoglobin",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Absolute Lymphocyte Count",
+      "count": 1,
+      "min": 1550.0,
+      "max": 1550.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Acanthocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Acetaminophen",
+      "count": 3,
+      "min": 5.3,
+      "max": 6.2,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Acetone",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Alanine Aminotransferase (ALT)",
+      "count": 609,
+      "min": 1.0,
+      "max": 6956.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Albumin",
+      "count": 413,
+      "min": 1.3,
+      "max": 5.6,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Albumin, Ascites",
+      "count": 6,
+      "min": 0.7,
+      "max": 2.0,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Albumin, Body Fluid",
+      "count": 2,
+      "min": 3.0,
+      "max": 3.0,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Albumin, Pleural",
+      "count": 3,
+      "min": 1.6,
+      "max": 1.9,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Albumin, Urine",
+      "count": 3,
+      "min": 0.5,
+      "max": 32.3,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Albumin/Creatinine, Urine",
+      "count": 3,
+      "min": 5.7,
+      "max": 425.0,
+      "unit": "mg/g"
+    },
+    {
+      "label": "Alkaline Phosphatase",
+      "count": 592,
+      "min": 25.0,
+      "max": 3051.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Alpha Antiplasmin",
+      "count": 1,
+      "min": 71.0,
+      "max": 71.0,
+      "unit": "%"
+    },
+    {
+      "label": "Alpha-Fetoprotein",
+      "count": 7,
+      "min": 1.0,
+      "max": 11.3,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Alveolar-arterial Gradient",
+      "count": 64,
+      "min": 137.0,
+      "max": 644.0,
+      "unit": "mm Hg"
+    },
+    {
+      "label": "Ammonia",
+      "count": 23,
+      "min": 24.0,
+      "max": 507.0,
+      "unit": "umol/L"
+    },
+    {
+      "label": "Amorphous Crystals",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Amphetamine Screen, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Amylase",
+      "count": 128,
+      "min": 11.0,
+      "max": 469.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Amylase, Ascites",
+      "count": 4,
+      "min": 20.0,
+      "max": 40.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Amylase, Body Fluid",
+      "count": 2,
+      "min": 28.0,
+      "max": 32.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Amylase, Pleural",
+      "count": 4,
+      "min": 18.0,
+      "max": 12020.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Amylase, Urine",
+      "count": 1,
+      "min": 13.0,
+      "max": 13.0,
+      "unit": "U/L"
+    },
+    {
+      "label": "Amylase/Creatinine Ratio, Urine",
+      "count": 1,
+      "min": 0.0,
+      "max": 0.0,
+      "unit": "Ratio"
+    },
+    {
+      "label": "Anion Gap",
+      "count": 2134,
+      "min": 4.0,
+      "max": 46.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Anisocytosis",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Anti-Mitochondrial Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Anti-Nuclear Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Anti-Nuclear Antibody, Titer",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Anti-Smooth Muscle Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Asparate Aminotransferase (AST)",
+      "count": 603,
+      "min": 5.0,
+      "max": 13448.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Atypical Lymphocytes",
+      "count": 177,
+      "min": 0.0,
+      "max": 9.0,
+      "unit": "%"
+    },
+    {
+      "label": "Bacteria",
+      "count": 6,
+      "min": 0.0,
+      "max": 0.0,
+      "unit": ""
+    },
+    {
+      "label": "Bands",
+      "count": 231,
+      "min": 0.0,
+      "max": 30.0,
+      "unit": "%"
+    },
+    {
+      "label": "Barbiturate Screen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Barbiturate Screen, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Base Excess",
+      "count": 1166,
+      "min": -29.0,
+      "max": 20.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Basophilic Stippling",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Basophils",
+      "count": 546,
+      "min": 0.0,
+      "max": 5.0,
+      "unit": "%"
+    },
+    {
+      "label": "Benzodiazepine Screen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Benzodiazepine Screen, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Beta-2 Microglobulin",
+      "count": 2,
+      "min": 2.1,
+      "max": 2.2,
+      "unit": "mg/L"
+    },
+    {
+      "label": "Bicarbonate",
+      "count": 2151,
+      "min": 7.0,
+      "max": 47.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Bicarbonate, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Bilirubin",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "EU/dL"
+    },
+    {
+      "label": "Bilirubin, Direct",
+      "count": 60,
+      "min": 0.1,
+      "max": 32.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bilirubin, Indirect",
+      "count": 54,
+      "min": 0.1,
+      "max": 16.3,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bilirubin, Total",
+      "count": 629,
+      "min": 0.1,
+      "max": 46.8,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bilirubin, Total, Ascites",
+      "count": 5,
+      "min": 3.8,
+      "max": 18.5,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bilirubin, Total, Body Fluid",
+      "count": 1,
+      "min": 0.3,
+      "max": 0.3,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bilirubin, Total, Pleural",
+      "count": 2,
+      "min": 1.3,
+      "max": 1.4,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Bite Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Blasts",
+      "count": 10,
+      "min": 0.0,
+      "max": 17.0,
+      "unit": "%"
+    },
+    {
+      "label": "Blood",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Blood Parasite Smear",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Blood, Occult",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Blue Top Hold",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Burr Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "C-Reactive Protein",
+      "count": 3,
+      "min": 8.92,
+      "max": 274.7,
+      "unit": "mg/L"
+    },
+    {
+      "label": "C3",
+      "count": 1,
+      "min": 37.0,
+      "max": 37.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "C4",
+      "count": 1,
+      "min": 5.0,
+      "max": 5.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "CA-125",
+      "count": 1,
+      "min": 19.0,
+      "max": 19.0,
+      "unit": "U/mL"
+    },
+    {
+      "label": "CD10",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD117",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD11c",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD13",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD14",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD15",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD19",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD2",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD20",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD23",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD3",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD3 Cells, Percent",
+      "count": 1,
+      "min": 75.0,
+      "max": 75.0,
+      "unit": "%"
+    },
+    {
+      "label": "CD33",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD34",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "%"
+    },
+    {
+      "label": "CD4",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD4 Cells, Percent",
+      "count": 1,
+      "min": 34.0,
+      "max": 34.0,
+      "unit": "%"
+    },
+    {
+      "label": "CD4/CD8 Ratio",
+      "count": 1,
+      "min": 0.9,
+      "max": 0.9,
+      "unit": "Ratio"
+    },
+    {
+      "label": "CD41",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD45",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD5",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD56",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD64",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD7",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD71",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD8",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "CD8 Cells, Percent",
+      "count": 1,
+      "min": 39.0,
+      "max": 39.0,
+      "unit": "%"
+    },
+    {
+      "label": "CK-MB Index",
+      "count": 46,
+      "min": 0.4,
+      "max": 20.0,
+      "unit": "%"
+    },
+    {
+      "label": "Calcium Oxalate Crystals",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Calcium, Total",
+      "count": 1756,
+      "min": 4.7,
+      "max": 11.6,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Calculated Bicarbonate, Whole Blood",
+      "count": 18,
+      "min": 15.0,
+      "max": 37.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Calculated TBG",
+      "count": 3,
+      "min": 0.97,
+      "max": 1.06,
+      "unit": "Ratio"
+    },
+    {
+      "label": "Calculated Thyroxine (T4) Index",
+      "count": 3,
+      "min": 2.5,
+      "max": 4.1,
+      "unit": "ug/dL"
+    },
+    {
+      "label": "Calculated Total CO2",
+      "count": 1166,
+      "min": 5.0,
+      "max": 52.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Cancer Antigen 27.29",
+      "count": 9,
+      "min": 55.0,
+      "max": 81.0,
+      "unit": "U/mL"
+    },
+    {
+      "label": "Carbamazepine",
+      "count": 1,
+      "min": 7.8,
+      "max": 7.8,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Carboxyhemoglobin",
+      "count": 5,
+      "min": 1.0,
+      "max": 4.0,
+      "unit": "%"
+    },
+    {
+      "label": "Carcinoembyronic Antigen (CEA)",
+      "count": 18,
+      "min": 5.0,
+      "max": 2760.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Chloride",
+      "count": 2160,
+      "min": 73.0,
+      "max": 140.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Chloride, Body Fluid",
+      "count": 1,
+      "min": 103.0,
+      "max": 103.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Chloride, Urine",
+      "count": 21,
+      "min": 17.0,
+      "max": 173.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Chloride, Whole Blood",
+      "count": 87,
+      "min": 77.0,
+      "max": 121.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Cholesterol Ratio (Total/HDL)",
+      "count": 24,
+      "min": 1.4,
+      "max": 10.3,
+      "unit": "Ratio"
+    },
+    {
+      "label": "Cholesterol, HDL",
+      "count": 24,
+      "min": 24.0,
+      "max": 88.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Cholesterol, LDL, Calculated",
+      "count": 24,
+      "min": 2.0,
+      "max": 274.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Cholesterol, Total",
+      "count": 25,
+      "min": 41.0,
+      "max": 330.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Cocaine, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Cortisol",
+      "count": 64,
+      "min": 1.3,
+      "max": 151.4,
+      "unit": "ug/dL"
+    },
+    {
+      "label": "Creatine Kinase (CK)",
+      "count": 334,
+      "min": 13.0,
+      "max": 14080.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Creatine Kinase, MB Isoenzyme",
+      "count": 164,
+      "min": 1.0,
+      "max": 380.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Creatinine",
+      "count": 2174,
+      "min": 0.0,
+      "max": 138.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Creatinine, Ascites",
+      "count": 5,
+      "min": 1.1,
+      "max": 2.6,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Creatinine, Body Fluid",
+      "count": 1,
+      "min": 1.4,
+      "max": 1.4,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Creatinine, Pleural",
+      "count": 1,
+      "min": 1.2,
+      "max": 1.2,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Creatinine, Urine",
+      "count": 97,
+      "min": 9.0,
+      "max": 235.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "D-Dimer",
+      "count": 22,
+      "min": 309.0,
+      "max": 9209.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Digoxin",
+      "count": 18,
+      "min": 0.4,
+      "max": 1.5,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "EDTA Hold",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Elliptocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Envelope Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Eosinophil Count",
+      "count": 1,
+      "min": 190.0,
+      "max": 190.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Eosinophils",
+      "count": 559,
+      "min": 0.0,
+      "max": 11.8,
+      "unit": "%"
+    },
+    {
+      "label": "Epithelial Cells",
+      "count": 121,
+      "min": 0.0,
+      "max": 13.0,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "Estimated Actual Glucose",
+      "count": 2,
+      "min": 120.0,
+      "max": 263.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Estimated GFR (MDRD equation)",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Ethanol",
+      "count": 2,
+      "min": 69.0,
+      "max": 153.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "FMC-7",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Factor V",
+      "count": 1,
+      "min": 10.0,
+      "max": 10.0,
+      "unit": "%"
+    },
+    {
+      "label": "Factor VIII",
+      "count": 2,
+      "min": 238.0,
+      "max": 452.0,
+      "unit": "%"
+    },
+    {
+      "label": "Factor XIII",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "%"
+    },
+    {
+      "label": "Ferritin",
+      "count": 46,
+      "min": 15.0,
+      "max": 1986.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Fibrin Degradation Products",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Fibrinogen, Functional",
+      "count": 130,
+      "min": 52.0,
+      "max": 972.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Folate",
+      "count": 26,
+      "min": 4.5,
+      "max": 18.7,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Follicle Stimulating Hormone",
+      "count": 4,
+      "min": 1.7,
+      "max": 19.0,
+      "unit": "mIU/mL"
+    },
+    {
+      "label": "Fragmented Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Free Calcium",
+      "count": 558,
+      "min": 0.58,
+      "max": 1.38,
+      "unit": "mmol/L"
+    },
+    {
+      "label": "GR HOLD",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Gamma Glutamyltransferase",
+      "count": 6,
+      "min": 82.0,
+      "max": 553.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Gentamicin",
+      "count": 6,
+      "min": 0.5,
+      "max": 8.6,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Globulin",
+      "count": 13,
+      "min": 1.9,
+      "max": 4.2,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Glucose",
+      "count": 2418,
+      "min": 35.0,
+      "max": 1350.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Glucose, Ascites",
+      "count": 6,
+      "min": 102.0,
+      "max": 136.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Glucose, Body Fluid",
+      "count": 2,
+      "min": 2.0,
+      "max": 91.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Glucose, CSF",
+      "count": 11,
+      "min": 1.0,
+      "max": 105.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Glucose, Pleural",
+      "count": 7,
+      "min": 29.0,
+      "max": 214.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Glyco A",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Granular Casts",
+      "count": 6,
+      "min": 1.0,
+      "max": 8.0,
+      "unit": "#/lpf"
+    },
+    {
+      "label": "Granulocyte Count",
+      "count": 99,
+      "min": 0.0,
+      "max": 35200.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "Gray Top Hold (plasma)",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Green Top Hold (plasma)",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "H/O Smear",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "HIV Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "HLA-DR",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Haptoglobin",
+      "count": 31,
+      "min": 29.0,
+      "max": 371.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Hematocrit",
+      "count": 2317,
+      "min": 8.9,
+      "max": 53.3,
+      "unit": "%"
+    },
+    {
+      "label": "Hematocrit, Calculated",
+      "count": 126,
+      "min": 8.0,
+      "max": 42.0,
+      "unit": "%"
+    },
+    {
+      "label": "Hematocrit, Joint Fluid",
+      "count": 1,
+      "min": 4.5,
+      "max": 4.5,
+      "unit": "%"
+    },
+    {
+      "label": "Hematocrit, Other Fluid",
+      "count": 1,
+      "min": 2.5,
+      "max": 2.5,
+      "unit": "%"
+    },
+    {
+      "label": "Hemoglobin",
+      "count": 2149,
+      "min": 2.8,
+      "max": 18.2,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Heparin, LMW",
+      "count": 4,
+      "min": 0.14,
+      "max": 1.06,
+      "unit": "U/mL"
+    },
+    {
+      "label": "Hepatitis A Virus Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "Pos/Neg"
+    },
+    {
+      "label": "Hepatitis B Core Antibody, IgM",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Hepatitis B Surface Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Hepatitis B Surface Antigen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Hepatitis B Virus Core Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Hepatitis C Virus Antibody",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Human Chorionic Gonadotropin",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "mIU/mL"
+    },
+    {
+      "label": "Hyaline Casts",
+      "count": 19,
+      "min": 1.0,
+      "max": 24.0,
+      "unit": "#/lpf"
+    },
+    {
+      "label": "Hypersegmented Neutrophils",
+      "count": 1,
+      "min": 1.0,
+      "max": 1.0,
+      "unit": "%"
+    },
+    {
+      "label": "Hypochromia",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "INR(PT)",
+      "count": 1378,
+      "min": 0.9,
+      "max": 27.0,
+      "unit": ""
+    },
+    {
+      "label": "Immunofixation",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Immunofixation, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Immunoglobulin A",
+      "count": 9,
+      "min": 8.0,
+      "max": 281.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Immunoglobulin G",
+      "count": 23,
+      "min": 374.0,
+      "max": 7797.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Immunoglobulin M",
+      "count": 9,
+      "min": 5.0,
+      "max": 365.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Immunophenotyping",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Inhibitor Screen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Inpatient Hematology/Oncology Smear",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Intubated",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Iron",
+      "count": 50,
+      "min": 10.0,
+      "max": 132.0,
+      "unit": "ug/dL"
+    },
+    {
+      "label": "Iron Binding Capacity, Total",
+      "count": 49,
+      "min": 66.0,
+      "max": 417.0,
+      "unit": "ug/dL"
+    },
+    {
+      "label": "Iron Stain",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Joint Crystals, Number",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Kappa",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Ketone",
+      "count": 25,
+      "min": 10.0,
+      "max": 150.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "LD, Body Fluid",
+      "count": 2,
+      "min": 686.0,
+      "max": 818.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lactate",
+      "count": 578,
+      "min": 0.5,
+      "max": 26.3,
+      "unit": "mmol/L"
+    },
+    {
+      "label": "Lactate Dehydrogenase (LD)",
+      "count": 423,
+      "min": 88.0,
+      "max": 25300.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lactate Dehydrogenase, Ascites",
+      "count": 7,
+      "min": 42.0,
+      "max": 514.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lactate Dehydrogenase, CSF",
+      "count": 2,
+      "min": 17.0,
+      "max": 1459.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lactate Dehydrogenase, Pleural",
+      "count": 8,
+      "min": 114.0,
+      "max": 1655.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lambda",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Large Platelets",
+      "count": 1,
+      "min": 8.0,
+      "max": 8.0,
+      "unit": ""
+    },
+    {
+      "label": "Length of Urine Collection",
+      "count": 5,
+      "min": 24.0,
+      "max": 24.0,
+      "unit": ""
+    },
+    {
+      "label": "Leukocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Light Green Top Hold",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Lipase",
+      "count": 146,
+      "min": 6.0,
+      "max": 1445.0,
+      "unit": "IU/L"
+    },
+    {
+      "label": "Lupus Anticoagulant",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Luteinizing Hormone",
+      "count": 3,
+      "min": 6.7,
+      "max": 13.0,
+      "unit": "mIU/mL"
+    },
+    {
+      "label": "Lymphocytes",
+      "count": 588,
+      "min": 0.0,
+      "max": 100.0,
+      "unit": "%"
+    },
+    {
+      "label": "Lymphocytes, Percent",
+      "count": 1,
+      "min": 50.0,
+      "max": 50.0,
+      "unit": "%"
+    },
+    {
+      "label": "Lymphs",
+      "count": 12,
+      "min": 0.0,
+      "max": 100.0,
+      "unit": "%"
+    },
+    {
+      "label": "MCH",
+      "count": 2005,
+      "min": 20.9,
+      "max": 35.8,
+      "unit": "pg"
+    },
+    {
+      "label": "MCHC",
+      "count": 2007,
+      "min": 25.5,
+      "max": 39.0,
+      "unit": "%"
+    },
+    {
+      "label": "MCV",
+      "count": 2005,
+      "min": 68.0,
+      "max": 107.0,
+      "unit": "fL"
+    },
+    {
+      "label": "MacroOvalocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Macrocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Macrophage",
+      "count": 21,
+      "min": 2.0,
+      "max": 73.0,
+      "unit": "%"
+    },
+    {
+      "label": "Macrophages",
+      "count": 6,
+      "min": 3.0,
+      "max": 43.0,
+      "unit": "%"
+    },
+    {
+      "label": "Magnesium",
+      "count": 1918,
+      "min": 0.3,
+      "max": 4.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Mesothelial Cell",
+      "count": 13,
+      "min": 1.0,
+      "max": 19.0,
+      "unit": "%"
+    },
+    {
+      "label": "Mesothelial Cells",
+      "count": 7,
+      "min": 1.0,
+      "max": 26.0,
+      "unit": "%"
+    },
+    {
+      "label": "Mesothelial cells",
+      "count": 2,
+      "min": 1.0,
+      "max": 4.0,
+      "unit": "%"
+    },
+    {
+      "label": "Metamyelocytes",
+      "count": 176,
+      "min": 0.0,
+      "max": 9.0,
+      "unit": "%"
+    },
+    {
+      "label": "Methadone, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Methemoglobin",
+      "count": 5,
+      "min": 0.0,
+      "max": 1.0,
+      "unit": "%"
+    },
+    {
+      "label": "Methotrexate",
+      "count": 33,
+      "min": 0.02,
+      "max": 2.3,
+      "unit": "umol/L"
+    },
+    {
+      "label": "Microcytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Monocytes",
+      "count": 579,
+      "min": 0.0,
+      "max": 83.0,
+      "unit": "%"
+    },
+    {
+      "label": "Monos",
+      "count": 21,
+      "min": 0.0,
+      "max": 71.0,
+      "unit": "%"
+    },
+    {
+      "label": "Myelocytes",
+      "count": 176,
+      "min": 0.0,
+      "max": 7.0,
+      "unit": "%"
+    },
+    {
+      "label": "Myoglobin, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "NTproBNP",
+      "count": 31,
+      "min": 101.0,
+      "max": 31877.0,
+      "unit": "pg/mL"
+    },
+    {
+      "label": "Neutrophils",
+      "count": 546,
+      "min": 0.0,
+      "max": 97.6,
+      "unit": "%"
+    },
+    {
+      "label": "Nitrite",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "NonSquamous Epithelial Cell",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "Nucleated RBC",
+      "count": 2,
+      "min": 1.0,
+      "max": 6.0,
+      "unit": "%"
+    },
+    {
+      "label": "Nucleated Red Cells",
+      "count": 33,
+      "min": 0.0,
+      "max": 19.0,
+      "unit": "%"
+    },
+    {
+      "label": "O2 Flow",
+      "count": 44,
+      "min": 2.0,
+      "max": 100.0,
+      "unit": "L/min"
+    },
+    {
+      "label": "Opiate Screen, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Osmolality, Measured",
+      "count": 47,
+      "min": 245.0,
+      "max": 321.0,
+      "unit": "mOsm/kg"
+    },
+    {
+      "label": "Osmolality, Urine",
+      "count": 67,
+      "min": 105.0,
+      "max": 728.0,
+      "unit": "mOsm/kg"
+    },
+    {
+      "label": "Other",
+      "count": 4,
+      "min": 15.0,
+      "max": 99.0,
+      "unit": "%"
+    },
+    {
+      "label": "Other Cell",
+      "count": 3,
+      "min": 0.0,
+      "max": 20.0,
+      "unit": "%"
+    },
+    {
+      "label": "Other Cells",
+      "count": 6,
+      "min": 0.0,
+      "max": 6.0,
+      "unit": "%"
+    },
+    {
+      "label": "Ovalocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Oxygen",
+      "count": 338,
+      "min": 0.4,
+      "max": 100.0,
+      "unit": "%"
+    },
+    {
+      "label": "Oxygen Saturation",
+      "count": 343,
+      "min": 41.0,
+      "max": 99.0,
+      "unit": "%"
+    },
+    {
+      "label": "PEEP",
+      "count": 267,
+      "min": 0.0,
+      "max": 450.0,
+      "unit": ""
+    },
+    {
+      "label": "PEP, CSF",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "PT",
+      "count": 1377,
+      "min": 10.9,
+      "max": 109.9,
+      "unit": "sec"
+    },
+    {
+      "label": "PTT",
+      "count": 1415,
+      "min": 18.3,
+      "max": 150.0,
+      "unit": "sec"
+    },
+    {
+      "label": "Parathyroid Hormone",
+      "count": 12,
+      "min": 13.0,
+      "max": 135.0,
+      "unit": "pg/mL"
+    },
+    {
+      "label": "Pencil Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Phenobarbital",
+      "count": 31,
+      "min": 11.9,
+      "max": 46.5,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Phenytoin",
+      "count": 56,
+      "min": 2.0,
+      "max": 166.0,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Phenytoin, Free",
+      "count": 8,
+      "min": 0.9,
+      "max": 2.6,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Phenytoin, Percent Free",
+      "count": 8,
+      "min": 12.0,
+      "max": 24.0,
+      "unit": "%"
+    },
+    {
+      "label": "Phosphate",
+      "count": 1748,
+      "min": 0.8,
+      "max": 13.7,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Phosphate, Urine",
+      "count": 1,
+      "min": 106.9,
+      "max": 106.9,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Plasma",
+      "count": 1,
+      "min": 3.0,
+      "max": 3.0,
+      "unit": "%"
+    },
+    {
+      "label": "Plasma Cells",
+      "count": 4,
+      "min": 1.0,
+      "max": 6.0,
+      "unit": "%"
+    },
+    {
+      "label": "Platelet Clumps",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Platelet Count",
+      "count": 2085,
+      "min": 5.0,
+      "max": 782.0,
+      "unit": "K/uL"
+    },
+    {
+      "label": "Platelet Smear",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Poikilocytosis",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Polychromasia",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Polys",
+      "count": 54,
+      "min": 0.0,
+      "max": 98.0,
+      "unit": "%"
+    },
+    {
+      "label": "Porphobilinogen Screen",
+      "count": 1,
+      "min": 1.6,
+      "max": 1.6,
+      "unit": "+/-"
+    },
+    {
+      "label": "Potassium",
+      "count": 2278,
+      "min": 2.0,
+      "max": 8.8,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Potassium, Body Fluid",
+      "count": 1,
+      "min": 6.6,
+      "max": 6.6,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Potassium, Urine",
+      "count": 26,
+      "min": 11.0,
+      "max": 51.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Potassium, Whole Blood",
+      "count": 256,
+      "min": 2.4,
+      "max": 6.5,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Prolactin",
+      "count": 6,
+      "min": 4.6,
+      "max": 9362.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Promyelocytes",
+      "count": 9,
+      "min": 0.0,
+      "max": 5.0,
+      "unit": "%"
+    },
+    {
+      "label": "Prostate Specific Antigen",
+      "count": 10,
+      "min": 0.4,
+      "max": 337.9,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Prot. Electrophoresis, Urine",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "+/-"
+    },
+    {
+      "label": "Protein",
+      "count": 98,
+      "min": 25.0,
+      "max": 500.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Protein Electrophoresis",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Protein, Total",
+      "count": 29,
+      "min": 1.3,
+      "max": 10.6,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Protein/Creatinine Ratio",
+      "count": 12,
+      "min": 0.1,
+      "max": 11.3,
+      "unit": "Ratio"
+    },
+    {
+      "label": "Quantitative G6PD",
+      "count": 1,
+      "min": 8.9,
+      "max": 8.9,
+      "unit": "U/g/Hb"
+    },
+    {
+      "label": "RBC",
+      "count": 108,
+      "min": 0.0,
+      "max": 537.0,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "RBC, Ascites",
+      "count": 19,
+      "min": 10.0,
+      "max": 52950.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "RBC, CSF",
+      "count": 12,
+      "min": 0.0,
+      "max": 44333.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "RBC, Joint Fluid",
+      "count": 1,
+      "min": 7000.0,
+      "max": 7000.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "RBC, Other Fluid",
+      "count": 9,
+      "min": 0.0,
+      "max": 12450.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "RBC, Pleural",
+      "count": 11,
+      "min": 70.0,
+      "max": 48000.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "RDW",
+      "count": 2003,
+      "min": 11.3,
+      "max": 29.6,
+      "unit": "%"
+    },
+    {
+      "label": "Rapamycin",
+      "count": 1,
+      "min": 2.0,
+      "max": 2.0,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Red Blood Cell Fragments",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Red Blood Cells",
+      "count": 2005,
+      "min": 1.74,
+      "max": 6.62,
+      "unit": "m/uL"
+    },
+    {
+      "label": "Red Top Hold",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Renal Epithelial Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "Required O2",
+      "count": 64,
+      "min": 33.0,
+      "max": 100.0,
+      "unit": ""
+    },
+    {
+      "label": "Reticulocyte Count, Automated",
+      "count": 37,
+      "min": 0.4,
+      "max": 8.7,
+      "unit": "%"
+    },
+    {
+      "label": "Reticulocyte Count, Manual",
+      "count": 2,
+      "min": 1.8,
+      "max": 2.3,
+      "unit": "%"
+    },
+    {
+      "label": "SPECIMEN TYPE",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Salicylate",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Schistocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Sedimentation Rate",
+      "count": 3,
+      "min": 29.0,
+      "max": 110.0,
+      "unit": "mm/hr"
+    },
+    {
+      "label": "Serum Viscosity",
+      "count": 1,
+      "min": 2.8,
+      "max": 2.8,
+      "unit": " "
+    },
+    {
+      "label": "Sickle Cell Preparation",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Sodium",
+      "count": 2185,
+      "min": 117.0,
+      "max": 166.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Sodium, Body Fluid",
+      "count": 1,
+      "min": 109.0,
+      "max": 109.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Sodium, Urine",
+      "count": 72,
+      "min": 10.0,
+      "max": 197.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Sodium, Whole Blood",
+      "count": 107,
+      "min": 126.0,
+      "max": 152.0,
+      "unit": "mEq/L"
+    },
+    {
+      "label": "Specific Gravity",
+      "count": 296,
+      "min": 1.002,
+      "max": 1.048,
+      "unit": " "
+    },
+    {
+      "label": "Spherocytes",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "TDT",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Target Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Teardrop Cells",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Temperature",
+      "count": 439,
+      "min": 20.0,
+      "max": 39.7,
+      "unit": ""
+    },
+    {
+      "label": "Testosterone",
+      "count": 2,
+      "min": 70.0,
+      "max": 364.0,
+      "unit": "ng/dL"
+    },
+    {
+      "label": "Thrombin",
+      "count": 3,
+      "min": 14.2,
+      "max": 35.8,
+      "unit": "sec"
+    },
+    {
+      "label": "Thyroid Stimulating Hormone",
+      "count": 68,
+      "min": 0.038,
+      "max": 12.0,
+      "unit": "uIU/mL"
+    },
+    {
+      "label": "Thyroxine (T4)",
+      "count": 11,
+      "min": 2.7,
+      "max": 10.0,
+      "unit": "ug/dL"
+    },
+    {
+      "label": "Thyroxine (T4), Free",
+      "count": 22,
+      "min": 0.62,
+      "max": 2.2,
+      "unit": "ng/dL"
+    },
+    {
+      "label": "Tidal Volume",
+      "count": 229,
+      "min": 55.0,
+      "max": 1000.0,
+      "unit": ""
+    },
+    {
+      "label": "Tobramycin",
+      "count": 4,
+      "min": 6.8,
+      "max": 14.6,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Total Protein, Ascites",
+      "count": 9,
+      "min": 0.4,
+      "max": 3.2,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Total Protein, Body Fluid",
+      "count": 2,
+      "min": 4.8,
+      "max": 5.0,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Total Protein, CSF",
+      "count": 11,
+      "min": 8.0,
+      "max": 693.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Total Protein, Pleural",
+      "count": 8,
+      "min": 1.8,
+      "max": 4.3,
+      "unit": "g/dL"
+    },
+    {
+      "label": "Total Protein, Urine",
+      "count": 17,
+      "min": 6.0,
+      "max": 363.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Transferrin",
+      "count": 49,
+      "min": 51.0,
+      "max": 321.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Transitional Epithelial Cells",
+      "count": 1,
+      "min": 5.0,
+      "max": 5.0,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "Tricyclic Antidepressant Screen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Triglycer",
+      "count": 1,
+      "min": 36.0,
+      "max": 36.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Triglycerides",
+      "count": 37,
+      "min": 40.0,
+      "max": 391.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Triglycerides, Pleural",
+      "count": 3,
+      "min": 40.0,
+      "max": 632.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Triiodothyronine (T3)",
+      "count": 10,
+      "min": 54.0,
+      "max": 86.0,
+      "unit": "ng/dL"
+    },
+    {
+      "label": "Troponin I",
+      "count": 9,
+      "min": 0.3,
+      "max": 5.9,
+      "unit": "ng/ml"
+    },
+    {
+      "label": "Troponin T",
+      "count": 223,
+      "min": 0.01,
+      "max": 9.57,
+      "unit": "ng/mL"
+    },
+    {
+      "label": "Uhold",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Uptake Ratio",
+      "count": 3,
+      "min": 0.94,
+      "max": 1.03,
+      "unit": "Ratio"
+    },
+    {
+      "label": "Urea Nitrogen",
+      "count": 2158,
+      "min": 2.0,
+      "max": 242.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Urea Nitrogen, Urine",
+      "count": 44,
+      "min": 130.0,
+      "max": 1119.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Uric Acid",
+      "count": 158,
+      "min": 0.6,
+      "max": 18.5,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Uric Acid Crystals",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Uric Acid, Urine",
+      "count": 1,
+      "min": 29.7,
+      "max": 29.7,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Urine Appearance",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Urine Casts, Other",
+      "count": 1,
+      "min": 4.0,
+      "max": 4.0,
+      "unit": "#/lpf"
+    },
+    {
+      "label": "Urine Color",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Urine Mucous",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Urine Specimen Type",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Urine Volume",
+      "count": 5,
+      "min": 350.0,
+      "max": 2825.0,
+      "unit": "mL"
+    },
+    {
+      "label": "Urobilinogen",
+      "count": 61,
+      "min": 0.2,
+      "max": 12.0,
+      "unit": "mg/dL"
+    },
+    {
+      "label": "Valproic Acid",
+      "count": 14,
+      "min": 25.0,
+      "max": 120.0,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Vancomycin",
+      "count": 173,
+      "min": 2.5,
+      "max": 45.1,
+      "unit": "ug/mL"
+    },
+    {
+      "label": "Ventilation Rate",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Ventilator",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Vitamin B12",
+      "count": 37,
+      "min": 123.0,
+      "max": 1927.0,
+      "unit": "pg/mL"
+    },
+    {
+      "label": "Von Willebrand Factor Activity",
+      "count": 2,
+      "min": 342.0,
+      "max": 491.0,
+      "unit": "%"
+    },
+    {
+      "label": "Von Willebrand Factor Antigen",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "%"
+    },
+    {
+      "label": "WBC",
+      "count": 103,
+      "min": 0.0,
+      "max": 886.0,
+      "unit": "#/hpf"
+    },
+    {
+      "label": "WBC Casts",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": "#/lpf"
+    },
+    {
+      "label": "WBC Clumps",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "WBC Count",
+      "count": 1,
+      "min": 3.1,
+      "max": 3.1,
+      "unit": "K/uL"
+    },
+    {
+      "label": "WBC, Ascites",
+      "count": 19,
+      "min": 15.0,
+      "max": 200.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "WBC, CSF",
+      "count": 12,
+      "min": 0.0,
+      "max": 300.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "WBC, Joint Fluid",
+      "count": 2,
+      "min": 67.0,
+      "max": 4000.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "WBC, Other Fluid",
+      "count": 10,
+      "min": 0.0,
+      "max": 29500.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "WBC, Pleural",
+      "count": 11,
+      "min": 65.0,
+      "max": 39000.0,
+      "unit": "#/uL"
+    },
+    {
+      "label": "WBCP",
+      "count": 1,
+      "min": 5.0,
+      "max": 5.0,
+      "unit": "%"
+    },
+    {
+      "label": "White Blood Cells",
+      "count": 2021,
+      "min": 0.1,
+      "max": 78.2,
+      "unit": "K/uL"
+    },
+    {
+      "label": "Wright Giemsa",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Yeast",
+      "count": 0,
+      "min": NaN,
+      "max": NaN,
+      "unit": ""
+    },
+    {
+      "label": "Young Cells",
+      "count": 2,
+      "min": 0.0,
+      "max": 15.0,
+      "unit": "%"
+    },
+    {
+      "label": "pCO2",
+      "count": 1166,
+      "min": 11.0,
+      "max": 131.0,
+      "unit": "mm Hg"
+    },
+    {
+      "label": "pH",
+      "count": 1537,
+      "min": 5.0,
+      "max": 9.0,
+      "unit": "units"
+    },
+    {
+      "label": "pO2",
+      "count": 1166,
+      "min": 22.0,
+      "max": 560.0,
+      "unit": "mm Hg"
+    },
+    {
+      "label": "tacroFK",
+      "count": 46,
+      "min": 1.7,
+      "max": 27.2,
+      "unit": "ng/mL"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mimic3": {
+    "status": "integrated",
+    "parameters": 753,
+    "events": 76074
+  },
+  "indiana_xray": {
+    "status": "integrated",
+    "reports": 3955,
+    "terms": 1070
+  },
+  "lbmaske": {
+    "status": "integrated",
+    "images": 426,
+    "hospitals": 17
+  }
+}

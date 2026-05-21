@@ -34,11 +34,15 @@ VALUE_UNIT_PATTERN = re.compile(
 
 # Date patterns
 DATE_PATTERNS = [
+    # Enhanced date patterns for better extraction
+    re.compile(r'Date\s*[:\-]?\s*(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})', re.IGNORECASE),
+    re.compile(r'Report\s*Date\s*[:\-]?\s*(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})', re.IGNORECASE),
+    re.compile(r'Collection\s*Date\s*[:\-]?\s*(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})', re.IGNORECASE),
     re.compile(r'(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})'),  # DD/MM/YYYY or MM/DD/YYYY
     re.compile(r'(\d{4})[/\-.](\d{1,2})[/\-.](\d{1,2})'),  # YYYY/MM/DD
     re.compile(r'(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s+(\d{4})', re.IGNORECASE),
     re.compile(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s+(\d{1,2}),?\s+(\d{4})', re.IGNORECASE),
-    re.compile(r'Date\s*[:\-]?\s*(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})', re.IGNORECASE),
+    re.compile(r'(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{2})'),  # DD/MM/YY
 ]
 
 # Month name to number mapping
@@ -53,6 +57,9 @@ KNOWN_PARAM_PATTERNS = [
     r'hematocrit', r'hct', r'pcv', r'mcv', r'mch\b', r'mchc', r'rdw',
     r'neutrophil', r'lymphocyte', r'monocyte', r'eosinophil', r'basophil',
     r'esr\b', r'tsh', r't3\b', r't4\b', r'free t[34]', r'ft[34]',
+    # Enhanced thyroid patterns
+    r'triiodothyronine', r'thyroxine', r'total t3', r'total t4',
+    r'serum t3', r'serum t4', r'free triiodothyronine', r'free thyroxine',
     r'cholesterol', r'ldl', r'hdl', r'triglyceride', r'vldl',
     r'sgot', r'sgpt', r'ast\b', r'alt\b', r'bilirubin', r'alkaline',
     r'albumin', r'globulin', r'protein', r'ggt', r'a[/:]g ratio',
@@ -100,11 +107,18 @@ class BloodReportExtractor:
                     text_params = self._extract_from_text(text)
 
                     # Merge: add text params not already found in tables
-                    existing_names = {p['name'].lower() for p in parameters}
+                    # Use normalized names for better deduplication
+                    existing_names = set()
+                    for p in parameters:
+                        # Normalize: remove spaces, lowercase, keep only alphanumeric
+                        normalized = re.sub(r'[^a-z0-9]', '', p['name'].lower())
+                        existing_names.add(normalized)
+                    
                     for tp in text_params:
-                        if tp['name'].lower() not in existing_names:
+                        normalized = re.sub(r'[^a-z0-9]', '', tp['name'].lower())
+                        if normalized not in existing_names:
                             parameters.append(tp)
-                            existing_names.add(tp['name'].lower())
+                            existing_names.add(normalized)
 
             # Extract date from full text
             date = self._extract_date(full_text)
@@ -133,7 +147,7 @@ class BloodReportExtractor:
         header_idx = 0
         for i, row in enumerate(table):
             if row and any(
-                cell and any(kw in str(cell).lower() for kw in ['test', 'parameter', 'investigation', 'name'])
+                cell and any(kw in str(cell).lower() for kw in ['test', 'parameter', 'investigation', 'name', 'result'])
                 for cell in row if cell
             ):
                 header_idx = i
@@ -146,43 +160,54 @@ class BloodReportExtractor:
 
             # Clean cells
             cells = [str(c).strip() if c else "" for c in row]
+            cells = [c for c in cells if c and c != "None" and c.lower() not in ['test name', 'result', 'unit', 'bio.', 'ref.', 'interval', 'method']]
+            
+            if len(cells) < 2:
+                continue
 
-            # Find parameter name (first non-empty cell that matches known patterns)
-            name = ""
+            # Strategy: First cell is parameter name, second is value, third is unit, fourth is ref range
+            name = cells[0]
+            
+            # Skip if first cell looks like a header or section title
+            if any(kw in name.lower() for kw in ['test name', 'parameter', 'investigation', 'result', 'unit', 'range', 'reference', 'comment', 'interpretation']):
+                continue
+            
+            # Skip section headers (all caps, no numbers, longer than 5 chars)
+            # But allow short parameter names like FT3, FT4, TSH, etc.
+            if name.isupper() and len(name) > 5 and len(name.split()) <= 4 and not any(c.isdigit() for c in name):
+                continue
+            
+            # Skip if name is just a number
+            if re.match(r'^\d+\.?\d*$', name):
+                continue
+            
+            # Skip if name doesn't match any known parameter pattern
+            if not any(p.search(name) for p in self.param_patterns):
+                continue
+                
             value = ""
             unit = ""
             ref_range = ""
 
-            for cell in cells:
-                if not cell or cell == "None":
-                    continue
+            # Look for numeric value in second cell
+            if len(cells) >= 2:
+                val_match = re.match(r'^(\d+\.?\d*)$', cells[1].replace(",", ""))
+                if val_match:
+                    value = val_match.group(1)
+                    
+                    # Third cell is usually unit
+                    if len(cells) >= 3:
+                        unit_cell = cells[2]
+                        if re.match(r'^[a-zA-Z/%µ×³·\.\-]+(?:/[a-zA-Z/%µ×³·\.\-]+)?$', unit_cell):
+                            unit = unit_cell
+                    
+                    # Fourth cell or later might be reference range
+                    for j in range(3, len(cells)):
+                        if re.search(r'\d+\.?\d*\s*[-–]\s*\d+\.?\d*', cells[j]):
+                            ref_range = cells[j]
+                            break
 
-                # Check if this is a parameter name
-                if not name and any(p.search(cell) for p in self.param_patterns):
-                    name = cell
-                    continue
-
-                # Check if this looks like a numeric value
-                if not value:
-                    val_match = re.match(r'^(\d+\.?\d*)$', cell.replace(",", ""))
-                    if val_match:
-                        value = val_match.group(1)
-                        continue
-
-                # Check if this looks like a unit
-                if value and not unit and re.match(r'^[a-zA-Z/%µ×³·\.\-]+(?:/[a-zA-Z/%µ×³·\.\-]+)?$', cell):
-                    unit = cell
-                    continue
-
-                # Check if this looks like a reference range
-                if value and re.search(r'\d+\.?\d*\s*[-–]\s*\d+\.?\d*', cell):
-                    ref_range = cell
-                    continue
-
-            # If no name matched known patterns, use first cell
-            if not name and cells[0] and cells[0] != "None":
-                name = cells[0]
-
+            # Emit parameter if we found a value
             if name and value:
                 try:
                     float_val = float(value.replace(",", ""))
@@ -202,36 +227,76 @@ class BloodReportExtractor:
         parameters = []
         seen_names = set()
 
+        # Enhanced pattern for TATA 1mg / Metropolis format:
+        # "Hemoglobin 15.3 g/dL 13.0-17.0 Method"
+        # Name Value Unit RefRange [Method]
+        TATA_PATTERN = re.compile(
+            r'^([A-Za-z][A-Za-z\s\-]+?)\s+(\d+\.?\d*)\s+([a-zA-Z/%µ×³·\.\-]+(?:/[a-zA-Z/%µ×³·\.\-]+)?)\s+'
+            r'(\d+\.?\d*\s*[-–]\s*\d+\.?\d*)',
+            re.IGNORECASE
+        )
+
         for line in text.split('\n'):
             line = line.strip()
             if not line or len(line) < 3:
                 continue
 
-            # Skip header/footer lines
+            # Skip obvious header lines
             if any(kw in line.lower() for kw in [
-                'report', 'laboratory', 'hospital', 'clinic', 'doctor',
-                'patient', 'specimen', 'sample', 'page', 'date of',
-                'collected', 'received', 'reported', 'printed',
+                'test name', 'result', 'bio. ref', 'method', 'investigation',
+                'laboratory', 'hospital', 'clinic', 'doctor',
+                'patient id', 'specimen', 'sample type', 'page', 'barcode',
+                'collected via', 'referred by', 'report status',
             ]):
-                # But check if line also contains a parameter
-                has_param = any(p.search(line) for p in self.param_patterns)
-                if not has_param:
-                    continue
+                continue
 
-            # Try table-row pattern first
+            # Skip section headers (all caps, no numbers)
+            if line.isupper() and not re.search(r'\d', line):
+                continue
+
+            # Try TATA 1mg format first (most specific)
+            match = TATA_PATTERN.match(line)
+            if match:
+                name, value, unit, ref_range = match.groups()
+                name = name.strip()
+                
+                # Verify name looks like a parameter
+                if any(p.search(name.lower()) for p in self.param_patterns):
+                    normalized = re.sub(r'[^a-z0-9]', '', name.lower())
+                    if normalized not in seen_names:
+                        try:
+                            parameters.append({
+                                'name': name,
+                                'value': float(value.replace(',', '')),
+                                'unit': unit.strip(),
+                                'ref_range': ref_range.strip(),
+                            })
+                            seen_names.add(normalized)
+                        except ValueError:
+                            pass
+                continue
+
+            # Try table-row pattern
             match = TABLE_ROW_PATTERN.match(line)
             if match:
                 name, value, unit, ref_range = match.groups()
                 name = name.strip()
-                if name.lower() not in seen_names:
+                
+                # Reject if name contains numbers (likely malformed)
+                if re.search(r'\d', name):
+                    continue
+                    
+                # Normalize for deduplication
+                normalized = re.sub(r'[^a-z0-9]', '', name.lower())
+                if normalized not in seen_names:
                     try:
                         parameters.append({
                             'name': name,
-                            'value': float(value),
+                            'value': float(value.replace(',', '')),
                             'unit': unit.strip(),
                             'ref_range': (ref_range or "").strip(),
                         })
-                        seen_names.add(name.lower())
+                        seen_names.add(normalized)
                     except ValueError:
                         pass
                 continue
@@ -241,17 +306,23 @@ class BloodReportExtractor:
             if match:
                 name, value, unit, ref_range = match.groups()
                 name = name.strip()
+                
+                # Reject if name contains numbers (likely malformed)
+                if re.search(r'\d', name):
+                    continue
+                
                 # Verify name looks like a parameter
-                if any(p.search(name) for p in self.param_patterns):
-                    if name.lower() not in seen_names:
+                if any(p.search(name.lower()) for p in self.param_patterns):
+                    normalized = re.sub(r'[^a-z0-9]', '', name.lower())
+                    if normalized not in seen_names:
                         try:
                             parameters.append({
                                 'name': name,
-                                'value': float(value),
+                                'value': float(value.replace(',', '')),
                                 'unit': unit.strip(),
                                 'ref_range': (ref_range or "").strip(),
                             })
-                            seen_names.add(name.lower())
+                            seen_names.add(normalized)
                         except ValueError:
                             pass
 
@@ -283,7 +354,15 @@ class BloodReportExtractor:
                             # DD/MM/YYYY (Indian format common)
                             day, month, year = int(g0), int(g1), int(g2)
 
-                        return datetime(year, month, day)
+                        # Handle 2-digit years
+                        if year < 100:
+                            year += 2000 if year < 50 else 1900
+
+                        # Validate date is reasonable (not in future, not too old)
+                        from datetime import datetime
+                        current_year = datetime.now().year
+                        if 1990 <= year <= current_year + 1:
+                            return datetime(year, month, day)
                 except (ValueError, TypeError):
                     continue
 
